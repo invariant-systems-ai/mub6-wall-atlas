@@ -13,8 +13,8 @@ does not replace the proof.
 There are two modes, and the line between them is the whole point.
 
 - **Mode A (proof).** The exact, kernel-and-certificate-backed statement
-  `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple. It lives in the Zenodo
-  verification bundle (`make verify-global` + the exact attainment module). Float never touches
+  `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple. The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
+  checks the bound and attainment with `python3 proofs/replay.py complex`. Float never touches
   the claim path.
 - **Mode B (play).** This game. It computes the published feasibility functional in float64 so a
   player can *feel* the wall, and (optionally) uses Qiskit to sample measurement outcomes. It is
@@ -67,7 +67,7 @@ with and climb.
 | 3. **Python** | `numpy` | `play.py`, `feasibility.py`, `score_atlas.py`. The default. | B |
 | 4. **Qiskit (local)** | `qiskit` | `notebooks/03_mub6_embedded_wall.ipynb`: prepare the state on 3 qubits, sample the three MUBs. | B |
 | 5. **Real hardware** | IBM account | Optional: swap in an `qiskit-ibm-runtime` backend for a *feel-it* run. Earns a `Hardware Scout` badge, **never** a theorem badge. Terms change, so we do not document them; see <https://quantum.ibm.com> and IBM's own docs. | B |
-| 6. **Proof** | the bundle | `make verify-global` in the Zenodo bundle. Where game play becomes a checked theorem. | A |
+| 6. **Proof** | the bundle | `python3 proofs/replay.py complex` in the v1.3 kit. Where game play becomes a checked theorem. | A |
 
 A note for rungs 1, 2, and 5, given the "never label up" rule: a search (by hand, by AI, or on
 hardware) that reaches `f ~ 0.953` is **Mode B**. An AI-written explanation is not a certificate. The proof is rung 6, and only rung 6.
@@ -112,7 +112,8 @@ For real IBM Quantum hardware runs (optional, heavier):
 pip install -r requirements-hardware.txt  # adds qiskit-ibm-runtime
 ```
 
-To regenerate the canonical-triple binding from the verification bundle:
+To regenerate the canonical-triple binding, extract `baseline/mub6-wall-artifacts-v1.zip`
+from the v1.3 kit and substitute the path to its `public-export/` directory for `<bundle>` below.
 
 ```sh
 PYTHONPATH=<bundle>/python python3 tools/extract_canonical.py <bundle>

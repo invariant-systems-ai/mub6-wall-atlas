@@ -40,7 +40,7 @@ the formalization doing its job.
 
 Lean here certifies the **finite combinatorial spine** (above). The **analytic chain** of the
 load-bearing wall, the exact PSD/Veronese certificate that bounds the feasibility functional `f`,
-is exact-arithmetic Python today (`make verify-global` in the bundle), **not yet in Lean**.
+is checked in exact arithmetic by the [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) (`python3 proofs/replay.py complex`).
 Carrying pieces of it into the kernel is the open frontier and the reason this is a challenge,
 not a finished artifact. See `FAQ.md` ("Isn't this just Lean?") for how the Lean layer and the
 receipt layer relate: Lean proves, the receipts record provenance.

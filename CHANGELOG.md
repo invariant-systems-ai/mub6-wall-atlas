@@ -3,6 +3,13 @@
 All notable changes to the MUB(6) Wall Atlas. The atlas and the Zenodo verification bundle are
 two artifacts that must stay in lockstep; each release records the bundle deposit it targets.
 
+## 2026-11-28 — Paper and verification kit v1.3
+
+**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
+
+The current kit includes both exact checkers for the quaternionic pair and the original
+June archive used by the Atlas ledger.
+
 ## 0.1.0 (2026-06-13)
 
 Initial public release.

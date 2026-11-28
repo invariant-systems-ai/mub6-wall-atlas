@@ -1,6 +1,6 @@
 # Start here
 
-This is the short front door for the MUB(6) Wall Atlas.
+**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
 
 The atlas is a community project for mapping small, checkable obstruction results around the
 mutually unbiased bases problem in dimension six. The first mapped wall is deliberately narrow:
@@ -37,14 +37,7 @@ python3 qiskit_game/src/mub6_game/feasibility.py
 python3 qiskit_game/play.py
 ```
 
-The exact upper-bound theorem is checked in the Zenodo verification bundle, not in this archive:
-
-```sh
-# after downloading and unpacking DOI 10.5281/zenodo.20682233
-sha256sum -c SHA256SUMS
-make verify-global
-python3 python/mub6_d6_wall_attainment_exact.py
-```
+For the exact upper bound and the quaternionic pair, follow the [v1.3 replay commands](README.md#start-in-five-minutes). The kit includes both pair checkers and the June baseline.
 
 ## AI is allowed; evidence still has to land
 

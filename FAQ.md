@@ -11,10 +11,10 @@ scope is deliberately small.
 
 ### Then what is the actual claim?
 
-Exactly one load-bearing theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
+The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
 the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
 `W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the bundle (T1, d=10/12/24, boards) is labeled companion material.
+the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.3 journal paper](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1) also gives the two-copy agreement bound and proves that the exhibited quaternionic quartet admits an orthogonal pair of unbiased vectors.
 
 ### Didn't McNulty and Weigert already prove no vector extends this triple?
 
@@ -29,11 +29,11 @@ precisely the contribution. See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
 
 ### Why should I believe the upper bound rather than just the attainment?
 
-Because you do not have to believe it; you can check it. `make verify-global` runs a
+The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) includes `proofs/replay.py complex`, which runs a
 standard-library-only Python verifier that loads a stored exact PSD certificate `Q` and checks,
 in exact arithmetic, that `ztilde(v)ᵀ Q ztilde(v) = G_hom(v)·|v|⁴` as a polynomial identity
 (full symbolic expansion, not sampling) and that `Q` is PSD on the complement of its exact
-kernel. If both hold, `max f ≤ W` follows. ~150 s on commodity hardware.
+kernel. If both hold, `max f ≤ W` follows.
 
 ### The dimensions 441, 432, 370 appear in different places. Do they cohere?
 

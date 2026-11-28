@@ -2,6 +2,8 @@
 
 **A community project to map the feasibility walls of mutually unbiased bases in dimension six, one independently checkable brick at a time.**
 
+**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
+
 ---
 
 This starts from one verified subproblem and an open invitation: help build a public
@@ -15,10 +17,9 @@ The first brick is already on the table. After the canonical product triple
 
 proved on both sides: attainment by an explicit algebraic witness, and the matching global
 upper bound by an exact PSD/Veronese certificate (degree-4 Sym^4) with deterministic closure
-over the triple's 432-element symmetry group, with no floating-point step in the proof path. It
-is published on Zenodo under the concept DOI
-[10.5281/zenodo.20670933](https://doi.org/10.5281/zenodo.20670933) (which always resolves to the
-latest version), and it ships with a standard-library-only verifier you can run yourself.
+over a group of 432 symmetries of the triple. The journal paper gives the same bound as a
+minimum mean agreement probability of `(24 − √6)/120 ≈ 0.17959` when two independent copies
+of the same pure state are measured in the same uniformly chosen setting.
 
 **This does not solve MUB(6).** The 40-year open question is whether a fourth mutually unbiased
 basis exists in dimension six at all. This brick certifies one exact obstruction *after one
@@ -47,16 +48,16 @@ clear written critiques.
 If you are here to evaluate the mathematics rather than to play: the result is the two-sided
 exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an explicit
 attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
-deterministic closure over the triple's 432-element symmetry group). The honest non-claims live
+deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
 in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). Cite the work by its concept DOI
-`10.5281/zenodo.20670933` (always the latest version); for exact reproducibility the ledger pins
-the v1.1 version DOI `10.5281/zenodo.20682233`. The certificate's identity is
-`sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate: the bundle's
+in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.3](https://doi.org/10.5281/zenodo.24637309) for the paper
+and verification kit. The ledger pins the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
+which v1.3 includes in `baseline/`. The original certificate's identity is
+`sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate. The June manifest
 `SHA256SUMS` pins the compressed file `evidence/global-wall-certificate-Q-exact.json.gz` at
 `116f8e63...`, and `gunzip -c global-wall-certificate-Q-exact.json.gz | sha256sum` reproduces
 `c6badfeb...` (so the pin is recomputable by anyone, not asserted). To verify the theorem itself,
-fetch that version and run `make verify-global` (step 3 below). If you work in Lean, start at
+run the complex replay in step 3 below. If you work in Lean, start at
 [`LEAN-LANDING.md`](LEAN-LANDING.md): the combinatorial spine is kernel-checked in `lean/`
 (`lake build Mub6Lemmas`, no mathlib), with scoped first formalization bricks. The `qiskit_game/`
 puzzle lab is a separate on-ramp for newcomers; you can ignore it entirely.
@@ -97,16 +98,19 @@ python3 qiskit_game/src/mub6_game/feasibility.py   # self-test: the witness sits
 python3 qiskit_game/play.py                         # climb toward the wall and stall just below it
 ```
 
-**3. Decide the theorem exactly (the Zenodo bundle, Mode A):** the exact certificate is **not in
-this repo**; you must fetch it.
+**3. Verify the complex bound and the quaternionic pair.** From the [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309), extract `mub6-wall-artifacts-v1.3.zip`.
+Run these commands from the extracted directory with Python 3.11 or later, NumPy installed,
+and assertions enabled.
 
 ```sh
-# download and unpack the verification bundle from DOI 10.5281/zenodo.20682233, then:
-cd <unpacked-bundle>
-sha256sum -c SHA256SUMS            # every file matches its manifest hash
-make verify-global                 # independent stdlib-only checker of max f <= W  (~150 s)
-python3 python/mub6_d6_wall_attainment_exact.py   # the matching lower bound: f(v*) = W exactly
+python3 proofs/replay.py complex
+python3 proofs/verify_mub6_unbiased_pair.py
+python3 proofs/check_pair.py proofs/verify_mub6_unbiased_pair.py
 ```
+
+The first command checks the attaining state and the global upper bound for the canonical
+complex triple. The other two certify an orthogonal pair unbiased to the four quaternionic
+bases, using the same rational center and two different matrices.
 
 > **The split is deliberate.** Steps 1 and 2 are checkable from this archive, in float (Mode B):
 > you can confirm the witness sits at the wall and watch a search stall just below it. Step 3,

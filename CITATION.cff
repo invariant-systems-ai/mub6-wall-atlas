@@ -25,10 +25,11 @@ keywords:
   - formal verification
 references:
   - type: article
-    title: "The exact fourth-vector feasibility wall of the canonical MUB triple in dimension six"
+    title: "One equator, three axes: How close can one state come to uniform odds in three measurements in dimension six?"
     authors:
       - family-names: Erlwein
         given-names: Noah
-    doi: "10.5281/zenodo.20670933"
-    notes: "Concept (all-versions) DOI. This atlas revision was verified against version v1.1, DOI 10.5281/zenodo.20682233."
+    doi: "10.5281/zenodo.24637309"
+    version: "v1.3"
+    url: "https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1"
     year: 2026

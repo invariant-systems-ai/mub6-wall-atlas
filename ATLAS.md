@@ -1,5 +1,7 @@
 # The wall map
 
+**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
+
 What is mapped, what is open, and how strong each piece of evidence is. The map is the
 product, not any single result. Negative results (a closed form that does **not** exist, an SOS
 certificate that is provably absent) are first-class entries.
@@ -31,7 +33,7 @@ the claim path. `kernel` = Lean 4 theorem, axiom footprint at most `{propext, Qu
 
 | brick | frontier | what "done" looks like | level target | difficulty |
 |---|---|---|---|---|
-| [B1](SEED_ISSUES.md) | Reproduce | `make verify-global` + attainment pass on Linux / macOS / NixOS / Windows, transcript posted | n/a (RSE) | easy |
+| [B1](SEED_ISSUES.md) | Reproduce | `python3 proofs/replay.py complex` passes on Linux / macOS / NixOS / Windows, transcript posted | n/a (RSE) | easy |
 | [B2](SEED_ISSUES.md) | Audit | Independently parse `global-wall-certificate-Q-exact.json.gz` and re-check the identity `[B]` from scratch | exact | medium |
 | [B3](SEED_ISSUES.md) | Audit | Re-implement the upper-bound checker in **Sage / Julia / Lean / Magma** and confirm `max f ≤ W` | exact | medium-hard |
 | [B4](SEED_ISSUES.md) | Formalize | Carry more of the analytic chain into the Lean kernel (a named paper lemma, the local certificate, or the attainment identities) | kernel | hard |
