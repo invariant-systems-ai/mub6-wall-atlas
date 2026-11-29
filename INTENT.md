@@ -15,9 +15,8 @@ What I would really like to help build is a community defect atlas for MUB(6): e
 pinned-triple walls, failed extensions, verifier bundles, formalized lemmas, SOS and
 certificate attempts, Weyl-board structure, and carefully labeled numerical evidence.
 
-The reason I think this matters is that MUB(6) has been hard partly because it is too easy to
-generate plausible-looking false positives. A better path may be to break the problem into
-small, independently checkable pieces that many people can audit or extend.
+A numerical search can turn up vectors that look unbiased at the precision of the calculation.
+I want others to be able to rerun a check and see which claims hold in exact arithmetic.
 
 This record is one brick. If it holds up, I would love for others to help choose, verify, or
 improve the next bricks: T1, parametric product triples, d=10, independent certificate
