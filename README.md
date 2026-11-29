@@ -6,10 +6,10 @@
 
 ## Check the quaternionic pair
 
-The v1.4 paper exhibits two orthogonal unit vectors, each unbiased to all four
-quaternionic bases. Proposition 5.3 proves that no third unit vector unbiased to all four
-can be orthogonal to both members of this pair. Whether a different orthogonal triple
-exists for these four bases remains open.
+Over the quaternions, the canonical triple described below extends to four mutually unbiased
+bases. The v1.4 paper exhibits two orthogonal unit vectors unbiased to all four. Proposition 5.3
+proves that no third unit vector unbiased to all four can be orthogonal to both members of
+this pair. Whether a different orthogonal triple exists for these four bases remains open.
 
 Extract the [fixed-pair supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1)
 and run this command in the extracted directory with Python 3.11 or later.
@@ -37,7 +37,7 @@ minimum mean agreement probability of `(24 − √6)/120 ≈ 0.17959` when two i
 of the same pure state are measured in the same uniformly chosen setting.
 
 Two 2026 preprints report proofs that the maximum number of mutually unbiased bases in
-complex dimension six is three. The Atlas computes how close one pure state can come to
+complex dimension six is three. The paper proves how close one pure state can come to
 uniform outcomes for the specific triple above. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
 The MUB(6) problem, Zauner's bound, the product-MUB

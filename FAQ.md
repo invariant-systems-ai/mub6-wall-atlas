@@ -5,9 +5,11 @@ actually claiming?" Those are the right instincts. Here are the honest answers.
 
 ### Did you solve MUB(6)?
 
-No. The open question, whether a fourth mutually unbiased basis exists in dimension six, is
-untouched. This certifies one exact obstruction *after one specific triple of bases*. The
-scope is deliberately small.
+No. Two 2026 preprints report proofs that three is the maximum number of mutually unbiased
+bases in complex dimension six. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
+
+For one specific triple of product bases, our paper proves exactly how close a pure state
+can come to uniform outcomes across all three settings.
 
 ### Then what is the actual claim?
 
