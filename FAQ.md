@@ -14,7 +14,9 @@ scope is deliberately small.
 The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
 the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
 `W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.3 journal paper](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1) also gives the two-copy agreement bound and proves that the exhibited quaternionic quartet admits an orthogonal pair of unbiased vectors.
+the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1) gives the sharp two-copy agreement bound. Over the quaternions,
+it exhibits two orthogonal vectors unbiased to all four bases. Proposition 5.3 proves that no
+third unbiased vector is orthogonal to both. Whether a different orthogonal triple exists remains open.
 
 ### Didn't McNulty and Weigert already prove no vector extends this triple?
 

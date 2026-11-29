@@ -1,6 +1,6 @@
 # The wall map
 
-**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
+**[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
 
 What is mapped, what is open, and how strong each piece of evidence is. The map is the
 product, not any single result. Negative results (a closed form that does **not** exist, an SOS

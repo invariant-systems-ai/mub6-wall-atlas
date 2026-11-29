@@ -3,6 +3,13 @@
 All notable changes to the MUB(6) Wall Atlas. The atlas and the Zenodo verification bundle are
 two artifacts that must stay in lockstep; each release records the bundle deposit it targets.
 
+## 2026-11-28 — Paper v1.4 and fixed-pair supplement
+
+**[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
+
+The [v1.4 preprint](https://doi.org/10.5281/zenodo.24640236) adds the proof that the exhibited quaternionic pair cannot be extended
+by a third common unbiased vector. The global certificate for the complex bound remains in the v1.3 kit.
+
 ## 2026-11-28 — Paper and verification kit v1.3
 
 **[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)

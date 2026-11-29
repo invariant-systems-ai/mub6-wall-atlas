@@ -2,7 +2,7 @@
 
 **A community project to map the feasibility walls of mutually unbiased bases in dimension six, one independently checkable brick at a time.**
 
-**[Read the journal paper (7 pages)](https://zenodo.org/records/24637309/files/mub6-wall-journal-v1.3.pdf?download=1)** · [Supplement (5 pages)](https://zenodo.org/records/24637309/files/mub6-wall-supplement-v1.3.pdf?download=1) · [Full paper (41 pages)](https://zenodo.org/records/24637309/files/mub6-wall-paper-v1.3.pdf?download=1) · [Verification kit (v1.3)](https://doi.org/10.5281/zenodo.24637309)
+**[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
 
 ---
 
@@ -50,8 +50,8 @@ exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an ex
 attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
 deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
 in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.3](https://doi.org/10.5281/zenodo.24637309) for the paper
-and verification kit. The ledger pins the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
+in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.4](https://doi.org/10.5281/zenodo.24640236) for the paper and its fixed-pair proof.
+The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) contains the global certificate. The ledger pins the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
 which v1.3 includes in `baseline/`. The original certificate's identity is
 `sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate. The June manifest
 `SHA256SUMS` pins the compressed file `evidence/global-wall-certificate-Q-exact.json.gz` at
@@ -98,7 +98,7 @@ python3 qiskit_game/src/mub6_game/feasibility.py   # self-test: the witness sits
 python3 qiskit_game/play.py                         # climb toward the wall and stall just below it
 ```
 
-**3. Verify the complex bound and the quaternionic pair.** From the [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309), extract `mub6-wall-artifacts-v1.3.zip`.
+**3. Verify the complex bound and the quaternionic pair.** From the [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309), download and extract [mub6-wall-artifacts-v1.3.zip](https://zenodo.org/records/24637309/files/mub6-wall-artifacts-v1.3.zip?download=1).
 Run these commands from the extracted directory with Python 3.11 or later, NumPy installed,
 and assertions enabled.
 
@@ -111,6 +111,10 @@ python3 proofs/check_pair.py proofs/verify_mub6_unbiased_pair.py
 The first command checks the attaining state and the global upper bound for the canonical
 complex triple. The other two certify an orthogonal pair unbiased to the four quaternionic
 bases, using the same rational center and two different matrices.
+
+To check Proposition 5.3 of the v1.4 paper, extract the [fixed-pair supplement](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1)
+and run `python3 replay.py` from its directory. Its four checks certify the exhibited pair and
+exclude a third vector that is unbiased to all four bases and orthogonal to both members of that pair.
 
 > **The split is deliberate.** Steps 1 and 2 are checkable from this archive, in float (Mode B):
 > you can confirm the witness sits at the wall and watch a search stall just below it. Step 3,
