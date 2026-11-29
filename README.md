@@ -4,6 +4,21 @@
 
 **[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
 
+## Check the quaternionic pair
+
+The v1.4 paper exhibits two orthogonal unit vectors, each unbiased to all four
+quaternionic bases. Proposition 5.3 proves that no third unit vector unbiased to all four
+can be orthogonal to both members of this pair. Whether a different orthogonal triple
+exists for these four bases remains open.
+
+Extract the [fixed-pair supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1)
+and run this command in the extracted directory with Python 3.11 or later.
+The four checks use only the Python standard library.
+
+```sh
+python3 replay.py
+```
+
 ---
 
 This starts from one verified subproblem and an open invitation: help build a public
@@ -21,11 +36,11 @@ over a group of 432 symmetries of the triple. The journal paper gives the same b
 minimum mean agreement probability of `(24 − √6)/120 ≈ 0.17959` when two independent copies
 of the same pure state are measured in the same uniformly chosen setting.
 
-**This does not solve MUB(6).** The 40-year open question is whether a fourth mutually unbiased
-basis exists in dimension six at all. This brick certifies one exact obstruction *after one
-specific triple*. That smaller, checkable scope is the whole point.
+Two 2026 preprints report proofs that the maximum number of mutually unbiased bases in
+complex dimension six is three. The Atlas computes how close one pure state can come to
+uniform outcomes for the specific triple above. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
-**And it does not discover the board.** The MUB(6) problem, Zauner's bound, the product-MUB
+The MUB(6) problem, Zauner's bound, the product-MUB
 constructions, and the entanglement obstruction this work leans on are decades of prior work
 (Wootters and Fields; Zauner; Bengtsson et al.; **McNulty and Weigert**; Jaming et al.; and
 others). The contribution here is the *exactness and checkability of particular walls*, not their
@@ -64,10 +79,9 @@ puzzle lab is a separate on-ramp for newcomers; you can ignore it entirely.
 
 ## Why an atlas, and why now
 
-MUB(6) has stayed hard partly because it is *too easy to generate plausible-looking false
-positives*: a promising numerical search, a near-miss construction, a symmetry that almost
-closes. A better path may be to break the problem into small, independently checkable pieces
-that many people can audit or extend, with the evidence level of each piece labeled honestly.
+A numerical search for unbiased vectors can produce a near miss that looks like a solution.
+The atlas records which constructions have exact certificates and which have numerical evidence,
+so others can audit or extend each result.
 
 That is what this atlas is: exact pinned-triple walls, failed extensions (negative results
 matter), verifier bundles, formalized lemmas, SOS and certificate attempts, Weyl-board
@@ -112,9 +126,7 @@ The first command checks the attaining state and the global upper bound for the 
 complex triple. The other two certify an orthogonal pair unbiased to the four quaternionic
 bases, using the same rational center and two different matrices.
 
-To check Proposition 5.3 of the v1.4 paper, extract the [fixed-pair supplement](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1)
-and run `python3 replay.py` from its directory. Its four checks certify the exhibited pair and
-exclude a third vector that is unbiased to all four bases and orthogonal to both members of that pair.
+For the v1.4 proof that this pair cannot extend to a triple, follow [Check the quaternionic pair](#check-the-quaternionic-pair).
 
 > **The split is deliberate.** Steps 1 and 2 are checkable from this archive, in float (Mode B):
 > you can confirm the witness sits at the wall and watch a search stall just below it. Step 3,
