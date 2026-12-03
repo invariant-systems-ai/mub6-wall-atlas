@@ -8,8 +8,7 @@ actually claiming?" Those are the right instincts. Here are the honest answers.
 No. Two 2026 preprints report proofs that three is the maximum number of mutually unbiased
 bases in complex dimension six. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
-For one specific triple of product bases, our paper proves exactly how close a pure state
-can come to uniform outcomes across all three settings.
+Our question is about one pure state and three measurements. How close to uniform can the outcomes be? The [published paper](https://doi.org/10.5281/zenodo.24700607) gives exact answers for several triples and both extremes of the continuous family.
 
 ### Then what is the actual claim?
 
@@ -19,6 +18,10 @@ the maximum of the fourth-vector feasibility functional `f` over the unit sphere
 the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1) gives the sharp two-copy agreement bound. Over the quaternions,
 it exhibits two orthogonal vectors unbiased to all four bases. Proposition 5.3 proves that no
 third unbiased vector is orthogonal to both. Whether a different orthogonal triple exists remains open.
+
+### Did 128 cells finish the whole map?
+
+They finish one closed strip. At each point exactly six states, counted up to overall phase, tie for the lowest mean match rate. The same labels agree at every join. This leaves the first switch across the entire sector open. See [the exact region and evidence status](CORRIDOR.md). A new run of 10,000 pairs can dip below the wall because the theorem bounds the average over repeated experiments.
 
 ### Didn't McNulty and Weigert already prove no vector extends this triple?
 

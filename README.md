@@ -1,8 +1,18 @@
 # The MUB(6) Wall Atlas
 
-**A community project to map the feasibility walls of mutually unbiased bases in dimension six, one independently checkable brick at a time.**
+Two fair dice match about 1,667 times in 10,000 rolls. How close can two copies of the same quantum state come? Pick a spot on the map to choose three measurements. Each trial picks one of the three at random and uses it on both copies. The **wall** at that spot is the lowest average match rate any pure state can reach.
 
-**[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
+**[See where six states tie for the lowest match rate](CORRIDOR.md)**
+
+[![Counts of states reaching the minimum at the center, two corners and the marked strip](assets/corridor.png)](CORRIDOR.md)
+
+The numbers count states that tie. The lowest wall in the continuous family is about **1,708 expected matches** per 10,000 pairs. At the center it is **1,746**. The orange strip is enlarged for visibility. At each spot along it, exactly six states tie. The first change of winners across the full sector remains open.
+
+**[Read the published v1.5 paper (PDF)](https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1)** · [Editable source](https://zenodo.org/records/24700607/files/One_equator_three_axes_sources.zip?download=1) · [Verification kit](https://zenodo.org/records/24700607/files/One_equator_three_axes_verification.zip?download=1) · [Version DOI](https://doi.org/10.5281/zenodo.24700607)
+
+[Earlier v1.4 paper and fixed-pair checks](https://doi.org/10.5281/zenodo.24640236) · [v1.3 kit for the original complex bound](https://doi.org/10.5281/zenodo.24637309)
+
+The published paper proves the center result and the family extremes. The [corridor result](CORRIDOR.md) came later. The proof materials for that result are private.
 
 ## Check the quaternionic pair
 
@@ -21,9 +31,7 @@ python3 replay.py
 
 ---
 
-This starts from one verified subproblem and an open invitation: help build a public
-*defect atlas* for MUB(6), where many people can contribute independent bricks and own pieces
-of the map.
+## Where the Atlas began
 
 The first brick is already on the table. After the canonical product triple
 `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`, the maximum fourth-vector feasibility value is exactly
@@ -32,7 +40,7 @@ The first brick is already on the table. After the canonical product triple
 
 proved on both sides: attainment by an explicit algebraic witness, and the matching global
 upper bound by an exact PSD/Veronese certificate (degree-4 Sym^4) with deterministic closure
-over a group of 432 symmetries of the triple. The journal paper gives the same bound as a
+over a group of 432 symmetries of the triple. The paper gives the same bound as a
 minimum mean agreement probability of `(24 − √6)/120 ≈ 0.17959` when two independent copies
 of the same pure state are measured in the same uniformly chosen setting.
 
@@ -65,8 +73,8 @@ exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an ex
 attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
 deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
 in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.4](https://doi.org/10.5281/zenodo.24640236) for the paper and its fixed-pair proof.
-The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) contains the global certificate. The ledger pins the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
+in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.5](https://doi.org/10.5281/zenodo.24700607) for the family results and [v1.4](https://doi.org/10.5281/zenodo.24640236) for the original fixed-pair proof.
+The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) contains the isolated-triple certificate. The original entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
 which v1.3 includes in `baseline/`. The original certificate's identity is
 `sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate. The June manifest
 `SHA256SUMS` pins the compressed file `evidence/global-wall-certificate-Q-exact.json.gz` at

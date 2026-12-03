@@ -9,11 +9,11 @@ Ledger `v0.1.0`, **13 nodes**. Atlas points are non-financial, artifact-linked, 
 
 | metric | value |
 |---|---|
-| intrinsic points (results) | 73 |
+| intrinsic points (results) | 81 |
 | independent rerun points | 0 (0 x 5) |
 | independent implementation points | 0 (0 x 13) |
-| **total atlas points** | **73** |
-| independently reproduced nodes | 0 / 10 |
+| **total atlas points** | **81** |
+| independently reproduced nodes | 0 / 11 |
 
 ## Nodes
 
@@ -29,13 +29,12 @@ Ledger `v0.1.0`, **13 nodes**. Atlas points are non-financial, artifact-linked, 
 | `Wt.d16-board-room` | witness | exact | self-verified | 3 | 0 | 0 |
 | `C.two-board-lean` | certificate | kernel | self-verified | 21 | 0 | 0 |
 | `D.no-naive-sos` | defect | exact | self-verified | 3 | 0 | 0 |
-| `D.t1-global` | defect | none | open | 0 | 0 | 0 |
+| `D.t1-global` | wall | exact | self-verified | 8 | 0 | 0 |
 | `D.d10-closed-form` | defect | 60-digit | open | 0 | 0 | 0 |
 | `D.d24-exact` | defect | float | open | 0 | 0 | 0 |
 
 ## Open frontiers (routeable bricks)
 
-- `D.t1-global` T1 global upper bound open [none]
 - `D.d10-closed-form` d=10 wall has no closed form yet [60-digit]
 - `D.d24-exact` d=24 aligned-room ceiling not yet exact [float]
 

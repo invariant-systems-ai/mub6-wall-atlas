@@ -147,14 +147,21 @@ def verifier_refs(node: dict, digests: dict):
 
 
 def build_receipt(node: dict, digests: dict) -> dict:
+    if node["id"] == "D.t1-global":
+        # This post-June replay has its own Zenodo archive and launcher.
+        ref = "ledger/center-v1.5.json"
+        payload = (ATLAS / ref).read_bytes().replace(b"\r\n", b"\n")
+        pins = json.loads(payload)
+        digests = {**digests, ref: "sha256:" + hashlib.sha256(payload).hexdigest(),
+                   "verify.py": "sha256:" + pins["verify_py_sha256"]}
     arts = [a for a in (artifact_entry(p, digests, "evidence") for p in node.get("artifact", [])) if a]
     core = {
         "contract_version": CONTRACT,
-        "timestamp": RELEASE_TS,
+        "timestamp": node["last_reviewed"] + "T00:00:00Z" if "last_reviewed" in node else RELEASE_TS,
         "subject": {"kind": "research_claim", "repo": REPO, "program_id": PROGRAM_ID,
                     "claim_id": node["id"], "title": node["title"]},
         "claim": {"status": claim_status(node), "summary": node["claim"],
-                  "non_claims": [node["known_weaknesses"]], "last_reviewed": RELEASE_DATE},
+                  "non_claims": [node["known_weaknesses"]], "last_reviewed": node.get("last_reviewed", RELEASE_DATE)},
         "evidence": {"artifacts": arts, "verifiers": verifier_refs(node, digests)},
         "governance": {"public_safe": True, "ip_sensitive": False, "disclosure_tier": "public",
                        "next_gate": node["known_weaknesses"]},

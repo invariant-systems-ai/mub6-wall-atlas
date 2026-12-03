@@ -73,17 +73,9 @@ its footprint (`{propext, Quot.sound}` or fewer). For B4d, a reasoned recommenda
 
 ---
 
-## B5: Attack the T1 global upper bound  🔴  `[extend]`
+## B5 — Independently check the center wall  `[audit]`
 
-**Goal.** Make the second wall two-sided. T1 currently has an exact *attainment* witness
-(`W(T1) = (1163+38√3)/1265`) but no matching global upper bound.
-
-**Do.** Construct an exact PSD certificate for `W(T1) − f_{T1} ≥ 0` over the relevant field
-(`Q(i,√2,√3)` or its extension), by the X-space / transport route that worked for M1 or a new
-one. Note: T0 and T1 walls live in *different* fields, so the M1 certificate does not transfer
-directly.
-
-**Done when.** An exact certificate establishes `max f_{T1} ≤ W(T1)`, closing the wall.
+The original upper-bound question is closed by [v1.5](https://doi.org/10.5281/zenodo.24700607), Theorem 3.2. Download the verification ZIP and run `python -B verify.py center --receipt center.json`. For integer-only conditioning, extract `proofs/T1-center-proof.zip` and run `python -B replay.py --integer-only --receipt center.json`. Check the equality argument and report whether all 36 rays and the bound survive your independent replay.
 **Evidence target: `exact`.**
 
 ---
@@ -147,16 +139,9 @@ actually found (whether it held or not). Add it to `FAQ.md`.
 
 ---
 
-## B10: Parametric product triples between T0 and T1  🔴  `[extend]`
+## B10 — Find the first change of winners  `[extend]`
 
-**Goal.** Understand how the wall moves. T0 and T1 are two points; the path between them is
-unmapped.
-
-**Do.** Parametrize a family of product triples interpolating T0 and T1; measure the wall along
-it; ask whether `W(t)` varies continuously, in what field it lives, and where democracy breaks.
-
-**Done when.** A labeled wall-vs-parameter study is posted (`float`/`60-digit` to start; exact
-points are gold). **Evidence target: `60-digit` → `exact`.**
+T0 is isolated. Work within the continuous family, starting from the center T1. The [corridor](CORRIDOR.md) covers one thin strip. Compare candidate states outside it. A claim about the *first* switch needs a proof excluding earlier competitors at every angle, including the sector edges. Report the domain and whether your evidence is numerical or exact.
 
 ---
 

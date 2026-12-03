@@ -39,7 +39,7 @@ runnable artifacts.
 | **wall** | a proven obstruction or bound | `max f = W = (88 + 3√6)/100` for the canonical triple |
 | **witness** | a construction that attains, violates, or stress-tests a bound | the explicit algebraic witness attaining `W` |
 | **certificate** | a machine-checkable proof artifact | the exact PSD certificate + independent stdlib verifier |
-| **defect** | a mapped failure mode (where *not* to waste effort) | no degree-4/6 SOS certificate exists; T1 global bound open |
+| **defect** | a mapped failure mode (where *not* to waste effort) | no degree-4/6 SOS certificate exists |
 
 A defect node is a first-class result: it says where the next method has to be stronger.
 
@@ -92,7 +92,7 @@ is the ground the scoring stands on, not an entry in it.
 
 ## The game loop
 
-1. **Pick a board:** canonical triple, T1, d=10, the Weyl board, parametric product triples.
+1. **Pick a board:** canonical triple, T1, d=10, the Weyl board, continuous family.
 2. **Lay a brick:** a witness, a bound, a certificate, a formalization, a search, a refutation.
 3. **Assign an evidence level** honestly, per the ladder above.
 4. **Add or update a node** and earn its atlas points.

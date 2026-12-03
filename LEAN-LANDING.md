@@ -1,5 +1,7 @@
 # MUB(6) Wall Atlas: a Lean formalization challenge
 
+The [six-winner corridor](CORRIDOR.md) is a separate Lean result using classical choice. The scored targets below keep their stricter two-axiom rule.
+
 A research game wrapped around a Lean 4 verification target. If you are a Lean person, this is
 the front door; the points, badges, and Qiskit puzzle are an outer ring you can ignore.
 

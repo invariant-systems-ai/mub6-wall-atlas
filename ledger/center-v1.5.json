@@ -1,0 +1,11 @@
+{
+  "bundle_doi": "10.5281/zenodo.24700607",
+  "verification_zip_sha256": "32c6e589e7eba8491c7634347608f6e01bf45a62cda80eefb7c6e0176236b69f",
+  "verify_py_sha256": "c36f1995e9f89bc4a1a6036ce11383a02e127ad90d72ded49831fd31989e7d04",
+  "center_zip_sha256": "80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f",
+  "review_date": "2026-12-03",
+  "center": "PASS",
+  "integer_only": "PASS",
+  "minimum": "(861-38*sqrt(3))/4554",
+  "winning_rays": 36
+}

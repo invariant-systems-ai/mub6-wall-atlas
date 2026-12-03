@@ -127,8 +127,9 @@
       "independent_reruns": 0,
       "independent_implementations": 0,
       "dependencies": [],
-      "known_weaknesses": "Attainment only; the matching global upper bound is open (node D.t1-global / brick B5).",
-      "contributor": "N. Erlwein"
+      "known_weaknesses": "The June witness checks attainment. See D.t1-global for the matching upper bound and equality cases.",
+      "contributor": "N. Erlwein",
+      "last_reviewed": "2026-12-03"
     },
     {
       "id": "W.d12-d24-identity",
@@ -207,23 +208,25 @@
     },
     {
       "id": "D.t1-global",
-      "kind": "defect",
-      "title": "T1 global upper bound open",
-      "claim": "The matching global upper bound for W(T1) is not yet established; T1 is one-sided (attainment only). T0 and T1 walls live in different fields.",
-      "scope": "indirect product triple (T1), d=6 (upper bound)",
+      "kind": "wall",
+      "title": "T1 center wall and 36 equality rays",
+      "claim": "The minimum agreement is (861 - 38*sqrt(3))/4554, attained by exactly 36 pure-state rays. Equivalently max f = (1163 + 38*sqrt(3))/1265.",
+      "scope": "Center of the continuous family (T1), all pure complex states in d=6",
       "artifact": [
-        "python/mub6_t1_wall_study.py"
+        "ledger/center-v1.5.json"
       ],
-      "verifier": "none",
-      "evidence_level": "none",
-      "status": "open",
+      "verifier": "python -B verify.py center --receipt center.json",
+      "evidence_level": "exact",
+      "status": "self-verified",
       "independent_reruns": 0,
       "independent_implementations": 0,
       "dependencies": [
         "Wt.t1-attainment"
       ],
-      "known_weaknesses": "Open frontier (brick B5).",
-      "contributor": "open"
+      "known_weaknesses": "Exact computational proof for the center only. An independent audit is invited in B5.",
+      "contributor": "N. Erlwein",
+      "last_reviewed": "2026-12-03",
+      "bundle_doi": "10.5281/zenodo.24700607"
     },
     {
       "id": "D.d10-closed-form",

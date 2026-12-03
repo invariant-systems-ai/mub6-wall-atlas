@@ -6,9 +6,7 @@ post, or a future comment when someone asks what this is.*
 ---
 
 I want to be clear about the intent here.
-
-This is not meant as "please believe my MUB(6) paper," and it is not a claim to have solved
-MUB(6). The result is one exact, checkable subproblem: the fourth-vector feasibility wall for
+I want to know how evenly a single pure state can spread its outcomes across three measurements. The original certificate answers that for the isolated product triple. The map now includes the center, the family extremes and a [whole corridor of six winners](CORRIDOR.md).
 the canonical product triple.
 
 What I would really like to help build is a community defect atlas for MUB(6): exact
@@ -19,7 +17,7 @@ A numerical search can turn up vectors that look unbiased at the precision of th
 I want others to be able to rerun a check and see which claims hold in exact arithmetic.
 
 This record is one brick. If it holds up, I would love for others to help choose, verify, or
-improve the next bricks: T1, parametric product triples, d=10, independent certificate
+improve the next pieces, including changes of winners, d=10, independent certificate
 checkers, or Lean formalization. The goal is not for one person to own the problem. The goal
 is to make the wall mappable.
 

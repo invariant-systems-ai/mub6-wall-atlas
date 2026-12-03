@@ -1,6 +1,10 @@
 # The wall map
 
-**[Read the v1.4 paper (15-page PDF)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1)** · [Editable LaTeX source (ZIP)](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA_sources.zip?download=1) · [Fixed-pair verification supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1) · [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309)
+**[Six winners along a whole corridor](CORRIDOR.md)**
+
+**[Read the published v1.5 paper (PDF)](https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1)** · [Editable source](https://zenodo.org/records/24700607/files/One_equator_three_axes_sources.zip?download=1) · [Verification kit](https://zenodo.org/records/24700607/files/One_equator_three_axes_verification.zip?download=1) · [Version DOI](https://doi.org/10.5281/zenodo.24700607)
+
+[Earlier v1.4 paper and fixed-pair checks](https://doi.org/10.5281/zenodo.24640236) · [v1.3 kit for the original complex bound](https://doi.org/10.5281/zenodo.24637309)
 
 What is mapped, what is open, and how strong each piece of evidence is. The map is the
 product, not any single result. Negative results (a closed form that does **not** exist, an SOS
@@ -23,11 +27,25 @@ the claim path. `kernel` = Lean 4 theorem, axiom footprint at most `{propext, Qu
 | M1 | **Canonical triple wall (two-sided)** | `max f = W = (88 + 3√6)/100` after `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}` | **exact** + independent verifier | `mub6_d6_wall_attainment_exact`, `mub6_global_wall_exact_certificate`, `mub6_transport_closure_exact`, `verify_global_certificate.py` |
 | M2 | Local interval certificate | `f(u) < W` for all `0 < θ(u,v*) ≤ r₀ = 111/12640` | exact | `mub6_d6_wall_local_certificate` |
 | M3 | Product-ceiling law | `f_prod = (d−a)/(d−1)`, plus the unaligned/conditioned extension | exact | `mub6_product_ceiling_law_verifier`, `mub6_unaligned_product_ceiling` |
-| M4 | **T1 second wall (attainment)** | `W(T1) = (1163 + 38√3)/1265`, exact algebraic witness; minpoly `6325x² − 11630x + 5329` | exact (attainment side) | `mub6_t1_wall_study`, `mub6_t1_exact_attainment` |
+| M4 | **Center T1 (two-sided)** | `W(T1) = (1163 + 38√3)/1265`, 36 attaining rays | exact | [v1.5 kit](https://doi.org/10.5281/zenodo.24700607), `python -B verify.py center` |
 | M5 | d12/d24 defect identity | `11·(1−W₁₂) = 23·(1−W₂₄)`, explained by the lift-law lemma | exact + 60-digit | `mub6_d12_d24_closed_form_hunt`, `mub6_round7_profile_lift_algebra`, `mub6_lift_law_lemma` |
 | M6 | d=16 board room | 17 MUBs via dual-basis symplectic spread over GF(16), exact 255-dim tiling | exact chain | `mub6_d16_room_scan` |
 | M7 | Two-board combinatorial frame | F₂⁶ hexagram board + Z₆² Weyl board (12 lines, 24 maximal triples, CRT factorization) | **kernel** (Lean) | `mub6_iching_weyl_boards`, `lean/Mub6Lemmas/IChingBoardCap.lean` |
 | M8 | No naive SOS | no degree-4 and no degree-6 SOS certificate for `W − f` in the naive cone (a *negative* result) | exact | `mub6_degree6_refutation_exact` |
+
+## Continuous family
+
+[Manvir Jaswal’s classification](https://manvirjaswal.github.io/papers/mub-triplets/jaswal-mub6-triplets.pdf) supplies the measurement families. T0 is isolated. T1 is the center of the continuous family. The wall measures the most uniform outcomes achievable by varying the state at a fixed point.
+
+| Point or region | Minimum mean agreement | What has been proved |
+| --- | --- | --- |
+| Isolated T0 | 17.95876% | Sharp value, outside the continuous family |
+| Center T1 | 17.46118% | Sharp value, 36 minimizing rays |
+| Real corner, α = 1 | 17.07911% | Lowest wall in the continuous family |
+| Outer tip | 17.75586% | Highest wall in the continuous family |
+| [Narrow corridor](CORRIDOR.md) | No formula given | Six minimizing rays throughout (private Lean check) |
+
+Percentages are rounded. The first four results are in [v1.5](https://doi.org/10.5281/zenodo.24700607). The later corridor theorem uses classical choice and is listed separately from the scored two-axiom Lean targets.
 
 ## Open frontiers (bricks to claim)
 
@@ -37,12 +55,12 @@ the claim path. `kernel` = Lean 4 theorem, axiom footprint at most `{propext, Qu
 | [B2](SEED_ISSUES.md) | Audit | Independently parse `global-wall-certificate-Q-exact.json.gz` and re-check the identity `[B]` from scratch | exact | medium |
 | [B3](SEED_ISSUES.md) | Audit | Re-implement the upper-bound checker in **Sage / Julia / Lean / Magma** and confirm `max f ≤ W` | exact | medium-hard |
 | [B4](SEED_ISSUES.md) | Formalize | Carry more of the analytic chain into the Lean kernel (a named paper lemma, the local certificate, or the attainment identities) | kernel | hard |
-| [B5](SEED_ISSUES.md) | Extend | The matching **global upper bound** for T1, making `W(T1)` two-sided like M1 | exact | hard |
+| [B5](SEED_ISSUES.md) | Audit | Independently check the center bound and its 36 equality rays | exact | hard |
 | [B6](SEED_ISSUES.md) | Extend | A closed form or a structural obstruction for the d=10 wall (defect ≈ 0.0225; no closed form found yet) | 60-digit → exact | hard |
 | [B7](SEED_ISSUES.md) | Document | A standalone note on the Z₆² Weyl-board census (lines, triples, CRT structure) readable without the rest | exact | easy-medium |
 | [B8](SEED_ISSUES.md) | Survey | A labeled census of prior MUB(6) obstruction / non-existence results and how M1 relates | n/a (survey) | medium |
 | [B9](SEED_ISSUES.md) | Audit | Extend the skeptical FAQ: add the question you would ask, with the answer you find | n/a | easy |
-| B10 | Extend | Parametric product triples between T0 and T1 (does the wall move continuously? in what field?) | 60-digit → exact | hard |
+| B10 | Extend | Locate the first change of minimizing states in the continuous family | exact | hard |
 | B11 | Extend | The d=24 aligned product room: exactify the `21/23` ceiling prediction beyond float | float → exact | medium-hard |
 
 If a brick you want is not listed, propose it (see the new-wall issue template). New frontiers

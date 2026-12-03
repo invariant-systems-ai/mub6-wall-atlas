@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+Added the sector map, the author-reported six-winner result and links to v1.5. Updated the center ledger entry after replaying the exact bound and 36 equality rays. The scored Lean rules are unchanged.
+
 All notable changes to the MUB(6) Wall Atlas. The atlas and the Zenodo verification bundle are
 two artifacts that must stay in lockstep; each release records the bundle deposit it targets.
 
