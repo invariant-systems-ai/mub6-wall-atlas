@@ -8,20 +8,20 @@ actually claiming?" Those are the right instincts. Here are the honest answers.
 No. Two 2026 preprints report proofs that three is the maximum number of mutually unbiased
 bases in complex dimension six. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
-Our question is about one pure state and three measurements. How close to uniform can the outcomes be? The [published paper](https://doi.org/10.5281/zenodo.24700607) gives exact answers for several triples and both extremes of the continuous family.
+Our question is about one pure state and three measurements. How close to uniform can the outcomes be? The [v1.5.1 reader edition](https://doi.org/10.5281/zenodo.24805044) gives exact answers for several triples and both extremes of the continuous family.
 
 ### Then what is the actual claim?
 
 The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
 the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
 `W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1) gives the sharp two-copy agreement bound. Over the quaternions,
+the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://doi.org/10.5281/zenodo.24640236) gives the sharp two-copy agreement bound. Over the quaternions,
 it exhibits two orthogonal vectors unbiased to all four bases. Proposition 5.3 proves that no
 third unbiased vector is orthogonal to both. Whether a different orthogonal triple exists remains open.
 
 ### Did 128 cells finish the whole map?
 
-They finish one closed strip. At each point exactly six states, counted up to overall phase, tie for the lowest mean match rate. The same labels agree at every join. This leaves the first switch across the entire sector open. See [the exact region and evidence status](CORRIDOR.md). A new run of 10,000 pairs can dip below the wall because the theorem bounds the average over repeated experiments.
+The 128 cells cover the orange strip on the figure. Within it the same six moving states tie throughout. The later [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) treats the whole continuous family. Interior spokes have one crossing, while the two groups tie at every positive radius short of the tip on the 30° mirror. See [the counts on each edge and the evidence for each result](CORRIDOR.md). A single run of 10,000 pairs can dip below the wall because the wall bounds the expected match rate.
 
 ### Didn't McNulty and Weigert already prove no vector extends this triple?
 
@@ -36,7 +36,7 @@ precisely the contribution. See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
 
 ### Why should I believe the upper bound rather than just the attainment?
 
-The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) includes `proofs/replay.py complex`, which runs a
+The open [v1.5.1 reader package](https://doi.org/10.5281/zenodo.24805044) includes the original v1.3 calculation. Its `python -B verify.py published` command runs a
 standard-library-only Python verifier that loads a stored exact PSD certificate `Q` and checks,
 in exact arithmetic, that `ztilde(v)ᵀ Q ztilde(v) = G_hom(v)·|v|⁴` as a polynomial identity
 (full symbolic expansion, not sampling) and that `Q` is PSD on the complement of its exact

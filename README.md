@@ -2,17 +2,19 @@
 
 Two fair dice match about 1,667 times in 10,000 rolls. How close can two copies of the same quantum state come? Pick a spot on the map to choose three measurements. Each trial picks one of the three at random and uses it on both copies. The **wall** at that spot is the lowest average match rate any pure state can reach.
 
-**[See where six states tie for the lowest match rate](CORRIDOR.md)**
+**[Meet the states that reach the wall](CORRIDOR.md)**
 
 [![Counts of states reaching the minimum at the center, two corners and the marked strip](assets/corridor.png)](CORRIDOR.md)
 
-The numbers count states that tie. The lowest wall in the continuous family is about **1,708 expected matches** per 10,000 pairs. At the center it is **1,746**. The orange strip is enlarged for visibility. At each spot along it, exactly six states tie. The first change of winners across the full sector remains open.
+The numbers on the picture count states that tie. The lowest wall in the continuous family is about **1,708 expected matches** per 10,000 pairs. At the center it is **1,746**. The orange strip is enlarged for visibility.
 
-**[Read the published v1.5 paper (PDF)](https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1)** · [Editable source](https://zenodo.org/records/24700607/files/One_equator_three_axes_sources.zip?download=1) · [Verification kit](https://zenodo.org/records/24700607/files/One_equator_three_axes_verification.zip?download=1) · [Version DOI](https://doi.org/10.5281/zenodo.24700607)
+On the 15° spoke, six states win, then twelve tie, then the other six win as the pin moves outward. The crossings approach radius 0.6713 near 30°. On the 30° mirror, both groups tie all the way from just outside the center to just short of the tip.
 
-[Earlier v1.4 paper and fixed-pair checks](https://doi.org/10.5281/zenodo.24640236) · [v1.3 kit for the original complex bound](https://doi.org/10.5281/zenodo.24637309)
+**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [Earlier family results and runnable reader package (v1.5.1)](https://doi.org/10.5281/zenodo.24805044)
 
-The published paper proves the center result and the family extremes. The [corridor result](CORRIDOR.md) came later. The proof materials for that result are private.
+Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zenodo.24640236) and the [v1.3 isolated-triple bound](https://doi.org/10.5281/zenodo.24637309).
+
+The author’s [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) gives the mathematical argument for the full-family result. Its computational certificates are private, so readers cannot replay the full map from the public files. The preprint has not been peer reviewed.
 
 ## Check the quaternionic pair
 
@@ -21,12 +23,10 @@ bases. The v1.4 paper exhibits two orthogonal unit vectors unbiased to all four.
 proves that no third unit vector unbiased to all four can be orthogonal to both members of
 this pair. Whether a different orthogonal triple exists for these four bases remains open.
 
-Extract the [fixed-pair supplement (ZIP)](https://zenodo.org/records/24640236/files/MUB6_fixed_pair_supplement_rev1.zip?download=1)
-and run this command in the extracted directory with Python 3.11 or later.
-The four checks use only the Python standard library.
+Download and extract the [v1.5.1 reader ZIP](https://zenodo.org/records/24805044/files/One_equator_three_axes_v1.5_self_contained_reader.zip?download=1). From its root directory, with Python 3.11 or later, NumPy installed and assertions enabled, run
 
 ```sh
-python3 replay.py
+python -B verify.py fixed-pair
 ```
 
 ---
@@ -73,8 +73,8 @@ exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an ex
 attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
 deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
 in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.5](https://doi.org/10.5281/zenodo.24700607) for the family results and [v1.4](https://doi.org/10.5281/zenodo.24640236) for the original fixed-pair proof.
-The [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309) contains the isolated-triple certificate. The original entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
+in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.5.1](https://doi.org/10.5281/zenodo.24805044) for the earlier family results and [v1.4](https://doi.org/10.5281/zenodo.24640236) for the original fixed-pair proof.
+The historical [v1.3 record](https://doi.org/10.5281/zenodo.24637309) identifies the release containing the isolated-triple certificate. The original entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
 which v1.3 includes in `baseline/`. The original certificate's identity is
 `sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate. The June manifest
 `SHA256SUMS` pins the compressed file `evidence/global-wall-certificate-Q-exact.json.gz` at
@@ -120,21 +120,14 @@ python3 qiskit_game/src/mub6_game/feasibility.py   # self-test: the witness sits
 python3 qiskit_game/play.py                         # climb toward the wall and stall just below it
 ```
 
-**3. Verify the complex bound and the quaternionic pair.** From the [v1.3 verification kit](https://doi.org/10.5281/zenodo.24637309), download and extract [mub6-wall-artifacts-v1.3.zip](https://zenodo.org/records/24637309/files/mub6-wall-artifacts-v1.3.zip?download=1).
-Run these commands from the extracted directory with Python 3.11 or later, NumPy installed,
-and assertions enabled.
+**3. Verify the original complex bound and the fixed quaternionic pair.** Extract the [open reader ZIP](https://zenodo.org/records/24805044/files/One_equator_three_axes_v1.5_self_contained_reader.zip?download=1) and run the following commands from its root directory with Python 3.11 or later, NumPy installed and assertions enabled.
 
 ```sh
-python3 proofs/replay.py complex
-python3 proofs/verify_mub6_unbiased_pair.py
-python3 proofs/check_pair.py proofs/verify_mub6_unbiased_pair.py
+python -B verify.py published
+python -B verify.py fixed-pair
 ```
 
-The first command checks the attaining state and the global upper bound for the canonical
-complex triple. The other two certify an orthogonal pair unbiased to the four quaternionic
-bases, using the same rational center and two different matrices.
-
-For the v1.4 proof that this pair cannot extend to a triple, follow [Check the quaternionic pair](#check-the-quaternionic-pair).
+The first command checks the earlier published results, including the isolated complex triple. The second checks the pair and the obstruction to extending that particular pair. These commands cover claims from the earlier papers.
 
 > **The split is deliberate.** Steps 1 and 2 are checkable from this archive, in float (Mode B):
 > you can confirm the witness sits at the wall and watch a search stall just below it. Step 3,

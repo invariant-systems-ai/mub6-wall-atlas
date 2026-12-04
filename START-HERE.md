@@ -1,10 +1,10 @@
 # Start here
 
-**[Six winners along a whole corridor](CORRIDOR.md)**
+**[Where the winning states change across the family](CORRIDOR.md)**
 
-**[Read the published v1.5 paper (PDF)](https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1)** · [Editable source](https://zenodo.org/records/24700607/files/One_equator_three_axes_sources.zip?download=1) · [Verification kit](https://zenodo.org/records/24700607/files/One_equator_three_axes_verification.zip?download=1) · [Version DOI](https://doi.org/10.5281/zenodo.24700607)
+**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [Earlier family results and runnable reader package (v1.5.1)](https://doi.org/10.5281/zenodo.24805044)
 
-[Earlier v1.4 paper and fixed-pair checks](https://doi.org/10.5281/zenodo.24640236) · [v1.3 kit for the original complex bound](https://doi.org/10.5281/zenodo.24637309)
+Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zenodo.24640236) and the [v1.3 isolated-triple bound](https://doi.org/10.5281/zenodo.24637309).
 
 The atlas is a community project for mapping small, checkable obstruction results around the
 mutually unbiased bases problem in dimension six. The first mapped wall is deliberately narrow:
@@ -41,7 +41,7 @@ python3 qiskit_game/src/mub6_game/feasibility.py
 python3 qiskit_game/play.py
 ```
 
-For the exact upper bound and the quaternionic pair, follow the [v1.3 replay commands](README.md#start-in-five-minutes). The kit includes both pair checkers and the June baseline.
+For the isolated complex triple and the fixed quaternionic pair, follow the [reader package commands](README.md#start-in-five-minutes).
 
 ## AI is allowed; evidence still has to land
 

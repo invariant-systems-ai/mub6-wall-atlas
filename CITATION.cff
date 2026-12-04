@@ -29,9 +29,27 @@ references:
     authors:
       - family-names: Erlwein
         given-names: Noah
+    doi: "10.5281/zenodo.24829337"
+    version: "v1.6"
+    url: "https://doi.org/10.5281/zenodo.24829337"
+    year: 2026
+  - type: article
+    title: "One equator, three axes: How close can one state come to uniform odds in three measurements in dimension six?"
+    authors:
+      - family-names: Erlwein
+        given-names: Noah
+    doi: "10.5281/zenodo.24805044"
+    version: "v1.5.1"
+    url: "https://doi.org/10.5281/zenodo.24805044"
+    year: 2026
+  - type: article
+    title: "One equator, three axes: How close can one state come to uniform odds in three measurements in dimension six?"
+    authors:
+      - family-names: Erlwein
+        given-names: Noah
     doi: "10.5281/zenodo.24700607"
     version: "v1.5"
-    url: "https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1"
+    url: "https://doi.org/10.5281/zenodo.24700607"
     year: 2026
   - type: article
     title: "One equator, three axes: How close can one state come to uniform odds in three measurements in dimension six?"
@@ -40,5 +58,5 @@ references:
         given-names: Noah
     doi: "10.5281/zenodo.24640236"
     version: "v1.4"
-    url: "https://zenodo.org/records/24640236/files/One_equator_three_axes_JPA.pdf?download=1"
+    url: "https://doi.org/10.5281/zenodo.24640236"
     year: 2026

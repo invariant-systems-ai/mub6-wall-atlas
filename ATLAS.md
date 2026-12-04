@@ -1,10 +1,10 @@
 # The wall map
 
-**[Six winners along a whole corridor](CORRIDOR.md)**
+**[Where the winning states change across the family](CORRIDOR.md)**
 
-**[Read the published v1.5 paper (PDF)](https://zenodo.org/records/24700607/files/One_equator_three_axes.pdf?download=1)** · [Editable source](https://zenodo.org/records/24700607/files/One_equator_three_axes_sources.zip?download=1) · [Verification kit](https://zenodo.org/records/24700607/files/One_equator_three_axes_verification.zip?download=1) · [Version DOI](https://doi.org/10.5281/zenodo.24700607)
+**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [Earlier family results and runnable reader package (v1.5.1)](https://doi.org/10.5281/zenodo.24805044)
 
-[Earlier v1.4 paper and fixed-pair checks](https://doi.org/10.5281/zenodo.24640236) · [v1.3 kit for the original complex bound](https://doi.org/10.5281/zenodo.24637309)
+Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zenodo.24640236) and the [v1.3 isolated-triple bound](https://doi.org/10.5281/zenodo.24637309).
 
 What is mapped, what is open, and how strong each piece of evidence is. The map is the
 product, not any single result. Negative results (a closed form that does **not** exist, an SOS
@@ -27,7 +27,7 @@ the claim path. `kernel` = Lean 4 theorem, axiom footprint at most `{propext, Qu
 | M1 | **Canonical triple wall (two-sided)** | `max f = W = (88 + 3√6)/100` after `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}` | **exact** + independent verifier | `mub6_d6_wall_attainment_exact`, `mub6_global_wall_exact_certificate`, `mub6_transport_closure_exact`, `verify_global_certificate.py` |
 | M2 | Local interval certificate | `f(u) < W` for all `0 < θ(u,v*) ≤ r₀ = 111/12640` | exact | `mub6_d6_wall_local_certificate` |
 | M3 | Product-ceiling law | `f_prod = (d−a)/(d−1)`, plus the unaligned/conditioned extension | exact | `mub6_product_ceiling_law_verifier`, `mub6_unaligned_product_ceiling` |
-| M4 | **Center T1 (two-sided)** | `W(T1) = (1163 + 38√3)/1265`, 36 attaining rays | exact | [v1.5 kit](https://doi.org/10.5281/zenodo.24700607), `python -B verify.py center` |
+| M4 | **Center T1 (two-sided)** | `W(T1) = (1163 + 38√3)/1265`, 36 attaining rays | exact | [open v1.5.1 reader](https://doi.org/10.5281/zenodo.24805044), `python -B verify.py center` |
 | M5 | d12/d24 defect identity | `11·(1−W₁₂) = 23·(1−W₂₄)`, explained by the lift-law lemma | exact + 60-digit | `mub6_d12_d24_closed_form_hunt`, `mub6_round7_profile_lift_algebra`, `mub6_lift_law_lemma` |
 | M6 | d=16 board room | 17 MUBs via dual-basis symplectic spread over GF(16), exact 255-dim tiling | exact chain | `mub6_d16_room_scan` |
 | M7 | Two-board combinatorial frame | F₂⁶ hexagram board + Z₆² Weyl board (12 lines, 24 maximal triples, CRT factorization) | **kernel** (Lean) | `mub6_iching_weyl_boards`, `lean/Mub6Lemmas/IChingBoardCap.lean` |
@@ -45,7 +45,9 @@ the claim path. `kernel` = Lean 4 theorem, axiom footprint at most `{propext, Qu
 | Outer tip | 17.75586% | Highest wall in the continuous family |
 | [Narrow corridor](CORRIDOR.md) | No formula given | Six minimizing rays throughout (private Lean check) |
 
-Percentages are rounded. The first four results are in [v1.5](https://doi.org/10.5281/zenodo.24700607). The later corridor theorem uses classical choice and is listed separately from the scored two-axiom Lean targets.
+Percentages are rounded. The earlier results at the center and the two extremes are available in the [v1.5.1 reader package](https://doi.org/10.5281/zenodo.24805044).
+
+On the 15° spoke, six states win, then twelve tie, then the other six win as the pin moves outward. The crossings approach radius 0.6713 near 30°. On the 30° mirror, both groups tie at every positive radius short of the tip. The author’s [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) gives the mathematical argument for the full-family result. Its computational certificates are private, so readers cannot replay the full map from the public files. The preprint has not been peer reviewed.
 
 ## Open frontiers (bricks to claim)
 
@@ -60,7 +62,7 @@ Percentages are rounded. The first four results are in [v1.5](https://doi.org/10
 | [B7](SEED_ISSUES.md) | Document | A standalone note on the Z₆² Weyl-board census (lines, triples, CRT structure) readable without the rest | exact | easy-medium |
 | [B8](SEED_ISSUES.md) | Survey | A labeled census of prior MUB(6) obstruction / non-existence results and how M1 relates | n/a (survey) | medium |
 | [B9](SEED_ISSUES.md) | Audit | Extend the skeptical FAQ: add the question you would ask, with the answer you find | n/a | easy |
-| B10 | Extend | Locate the first change of minimizing states in the continuous family | exact | hard |
+| B10 | Audit | Independently reproduce the winning-state counts and the limiting crossing radius reported in v1.6 | exact | hard |
 | B11 | Extend | The d=24 aligned product room: exactify the `21/23` ceiling prediction beyond float | float → exact | medium-hard |
 
 If a brick you want is not listed, propose it (see the new-wall issue template). New frontiers
