@@ -15,9 +15,32 @@ Our question is about one pure state and three measurements. How close to unifor
 The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
 the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
 `W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://doi.org/10.5281/zenodo.24640236) gives the sharp two-copy agreement bound. Over the quaternions,
-it exhibits two orthogonal vectors unbiased to all four bases. Proposition 5.3 proves that no
-third unbiased vector is orthogonal to both. Whether a different orthogonal triple exists remains open.
+the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://doi.org/10.5281/zenodo.24640236) gives the sharp two-copy agreement bound.
+
+### Could a different quaternionic pair admit a third unbiased vector?
+
+No. The canonical triple extends to four bases over the quaternions. No three mutually
+orthogonal vectors give uniform outcomes in all four. [Proposition 5.3 of v1.4](https://doi.org/10.5281/zenodo.24640236)
+excluded a third vector for one particular pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
+reports a computer-assisted proof that **every** orthogonal pair of pure states with uniform
+outcomes is maximal. This result is specific to that quartet.
+
+### Why do the papers give limits of two, four and twelve?
+
+The receiver must distinguish the messages perfectly from one copy. Each of the four
+prescribed measurements must give uniform outcomes for every message. In quaternionic
+dimension six, two pure messages fit. Allowing mixtures raises that limit to four.
+Twelve is the limit in a different model. Each outcome of the corresponding measurement
+in complex dimension twelve represents a two-dimensional complex subspace.
+
+### Does eleven mean there are only eleven codes?
+
+No. [Eleven overlap patterns for twelve messages](https://doi.org/10.5281/zenodo.25658723)
+finds 88 isolated codes, four circles and two six-dimensional tori. That makes 94 connected
+components. Two designs share a pattern exactly when a unitary symmetry of the tests followed
+by a continuous change of the design takes one to the other while preserving both requirements.
+There are eleven such patterns. Within a flexible family, the paper's angle test decides
+whether a symmetry alone suffices.
 
 ### Did 128 cells finish the whole map?
 

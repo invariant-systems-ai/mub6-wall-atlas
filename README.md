@@ -16,12 +16,36 @@ Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zeno
 
 The author’s [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) gives the mathematical argument for the full-family result. Its computational certificates are private, so readers cannot replay the full map from the public files. The preprint has not been peer reviewed.
 
-## Check the quaternionic pair
+## How many messages can four measurements hide?
 
-Over the quaternions, the canonical triple described below extends to four mutually unbiased
-bases. The v1.4 paper exhibits two orthogonal unit vectors unbiased to all four. Proposition 5.3
-proves that no third unit vector unbiased to all four can be orthogonal to both members of
-this pair. Whether a different orthogonal triple exists for these four bases remains open.
+Over the quaternions, the canonical triple below extends to four mutually unbiased bases.
+Suppose each of these measurements gives all six answers with equal probability
+for every message. How many messages can a receiver tell apart perfectly using a different
+measurement on a single copy?
+
+[**Two Is the Limit**](https://doi.org/10.5281/zenodo.25658740) gives the following maxima
+for this particular choice of tests.
+
+| State space and measurements | Maximum number of messages |
+| --- | ---: |
+| Quaternionic dimension six, four fixed bases, pure states | 2 |
+| Same four bases, mixtures allowed | 4 |
+| Complex dimension twelve, corresponding rank-two measurements, pure states | 12 |
+
+[**Eleven overlap patterns for twelve messages**](https://doi.org/10.5281/zenodo.25658723)
+classifies the twelve-message designs. They form 94 connected components. Once designs
+related by measurement symmetries are identified, 11 components remain. Each has its own
+overlap pattern. Some contain infinitely many designs.
+
+Each preprint links to its verification ZIP on Zenodo. See Section 13 of the first paper
+and Section 16 of the companion for the checks. The PDFs are CC BY 4.0. The ZIPs have
+their own Reader Verification License on the two records.
+
+### Check the quaternionic pair
+
+Proposition 5.3 of [v1.4](https://doi.org/10.5281/zenodo.24640236) ruled out a third
+orthogonal unbiased vector for one specific pair. The new preprint rules out **every**
+such triple for these four bases. The command below checks only the original pair.
 
 Download and extract the [v1.5.1 reader ZIP](https://zenodo.org/records/24805044/files/One_equator_three_axes_v1.5_self_contained_reader.zip?download=1). From its root directory, with Python 3.11 or later, NumPy installed and assertions enabled, run
 
