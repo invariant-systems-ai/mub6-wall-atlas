@@ -60,3 +60,19 @@ references:
     version: "v1.4"
     url: "https://doi.org/10.5281/zenodo.24640236"
     year: 2026
+  - type: article
+    title: "Two Is the Limit: Unbiased quaternionic rays in dimension six and twelve distinguishable complex states"
+    authors:
+      - family-names: Erlwein
+        given-names: Noah
+    doi: "10.5281/zenodo.25658740"
+    url: "https://doi.org/10.5281/zenodo.25658740"
+    year: 2026
+  - type: article
+    title: "Eleven overlap patterns for twelve messages"
+    authors:
+      - family-names: Erlwein
+        given-names: Noah
+    doi: "10.5281/zenodo.25658723"
+    url: "https://doi.org/10.5281/zenodo.25658723"
+    year: 2026
