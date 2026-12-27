@@ -21,7 +21,7 @@ the June bundle (T1, d=10/12/24, boards) is labeled companion material. [Corolla
 
 No. The canonical triple extends to four bases over the quaternions. No three mutually
 orthogonal vectors give uniform outcomes in all four. [Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29)
-excludes a third vector for one particular pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
+excludes a third vector for one particular pair. [Two Is the Limit](https://hexagonmath.org/2612.09291v1)
 reports a computer-assisted proof that **every** orthogonal pair of pure states with uniform
 outcomes is maximal. This result is specific to that quartet.
 
@@ -35,7 +35,7 @@ in complex dimension twelve represents a two-dimensional complex subspace.
 
 ### Does eleven mean there are only eleven codes?
 
-No. [Eleven overlap patterns for twelve messages](https://doi.org/10.5281/zenodo.25658723)
+No. [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1)
 finds 88 isolated codes, four circles and two six-dimensional tori. That makes 94 connected
 components. Two designs share a pattern exactly when a unitary symmetry of the tests followed
 by a continuous change of the design takes one to the other while preserving both requirements.
@@ -63,9 +63,15 @@ The [ledger and numerical example](README.md#start-in-five-minutes) run from thi
 The [v1.5.1 Zenodo record](https://doi.org/10.5281/zenodo.24805044) is public, but its files are now restricted,
 even though v1.6 describes the reader as open. The full-map certificates are private.
 
-[Two Is the Limit](https://doi.org/10.5281/zenodo.25658740) and [Eleven overlap patterns for twelve messages](https://doi.org/10.5281/zenodo.25658723)
-are computer-assisted preprints. Neither has been peer reviewed. Their public verification ZIPs
-cover the message results. They do not include the earlier Atlas reader.
+Both message papers are computer-assisted preprints. Neither has been peer reviewed.
+Read the papers on Hexagon and get the verification ZIPs from Zenodo.
+
+| Preprint | Verification package |
+| --- | --- |
+| [Two Is the Limit](https://hexagonmath.org/2612.09291v1) | [Message limits](https://doi.org/10.5281/zenodo.25658740) |
+| [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1) | [Classification and angles](https://doi.org/10.5281/zenodo.25658723) |
+
+These packages cover the message results. They do not include the earlier Atlas reader.
 
 ### Why should I believe the upper bound rather than just the attainment?
 

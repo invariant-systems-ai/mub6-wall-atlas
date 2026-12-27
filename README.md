@@ -24,7 +24,7 @@ Suppose each of these measurements gives all six answers with equal probability
 for every message. How many messages can a receiver tell apart perfectly using a different
 measurement on a single copy?
 
-[**Two Is the Limit**](https://doi.org/10.5281/zenodo.25658740) gives the following maxima
+[**Two Is the Limit**](https://hexagonmath.org/2612.09291v1) gives the following maxima
 for this particular choice of tests.
 
 | State space and measurements | Maximum number of messages |
@@ -33,19 +33,21 @@ for this particular choice of tests.
 | Same four bases, mixtures allowed | 4 |
 | Complex dimension twelve, corresponding rank-two measurements, pure states | 12 |
 
-[**Eleven overlap patterns for twelve messages**](https://doi.org/10.5281/zenodo.25658723)
+[**Eleven overlap patterns for twelve messages**](https://hexagonmath.org/2612.09292v1)
 classifies the twelve-message designs. They form 94 connected components. Once designs
 related by measurement symmetries are identified, 11 components remain. Each has its own
 overlap pattern. Some contain infinitely many designs.
 
 Both papers use computer-assisted proofs. Neither has been peer reviewed.
-Each Zenodo record offers a public verification ZIP under the Reader Verification License.
-The PDFs are CC BY 4.0. The ZIPs cover only the message results.
+The PDFs are CC BY 4.0. Zenodo hosts the verification packages for the
+[message limits](https://doi.org/10.5281/zenodo.25658740) and the
+[overlap patterns and angles](https://doi.org/10.5281/zenodo.25658723)
+under the Reader Verification License. The ZIPs cover only the message results.
 
 ### Check the quaternionic pair
 
 [Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29) rules out a third
-orthogonal unbiased vector for one specific pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
+orthogonal unbiased vector for one specific pair. [Two Is the Limit](https://hexagonmath.org/2612.09291v1)
 extends this to **every** such pair for the same four bases.
 
 To check the result for all pairs, follow Section 13 of *Two Is the Limit* and the README in
