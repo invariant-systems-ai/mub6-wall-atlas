@@ -8,20 +8,20 @@ actually claiming?" Those are the right instincts. Here are the honest answers.
 No. Two 2026 preprints report proofs that three is the maximum number of mutually unbiased
 bases in complex dimension six. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
-Our question is about one pure state and three measurements. How close to uniform can the outcomes be? The [v1.5.1 reader edition](https://doi.org/10.5281/zenodo.24805044) gives exact answers for several triples and both extremes of the continuous family.
+Our question is about one pure state and three measurements. How close to uniform can the outcomes be? [Theorems 3.1 and 3.2 of v1.6](https://doi.org/10.5281/zenodo.24829337) give both extremes of the continuous family and the value at its center.
 
 ### Then what is the actual claim?
 
 The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
 the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
 `W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the June bundle (T1, d=10/12/24, boards) is labeled companion material. The [v1.4 paper](https://doi.org/10.5281/zenodo.24640236) gives the sharp two-copy agreement bound.
+the June bundle (T1, d=10/12/24, boards) is labeled companion material. [Corollary 4.2 of v1.6](https://doi.org/10.5281/zenodo.24829337) gives the sharp two-copy agreement bound.
 
 ### Could a different quaternionic pair admit a third unbiased vector?
 
 No. The canonical triple extends to four bases over the quaternions. No three mutually
-orthogonal vectors give uniform outcomes in all four. [Proposition 5.3 of v1.4](https://doi.org/10.5281/zenodo.24640236)
-excluded a third vector for one particular pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
+orthogonal vectors give uniform outcomes in all four. [Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29)
+excludes a third vector for one particular pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
 reports a computer-assisted proof that **every** orthogonal pair of pure states with uniform
 outcomes is maximal. This result is specific to that quartet.
 
@@ -57,9 +57,20 @@ certify the constant the obstruction stops at. If your reaction is "they closed 
 computed the number," that is correct, and the exact value plus a runnable certificate is
 precisely the contribution. See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
 
+### Which checks can I run without requesting access?
+
+The [ledger and numerical example](README.md#start-in-five-minutes) run from this repository.
+The [v1.5.1 Zenodo record](https://doi.org/10.5281/zenodo.24805044) is public, but its files are now restricted,
+even though v1.6 describes the reader as open. The full-map certificates are private.
+
+[Two Is the Limit](https://doi.org/10.5281/zenodo.25658740) and [Eleven overlap patterns for twelve messages](https://doi.org/10.5281/zenodo.25658723)
+are computer-assisted preprints. Neither has been peer reviewed. Their public verification ZIPs
+cover the message results. They do not include the earlier Atlas reader.
+
 ### Why should I believe the upper bound rather than just the attainment?
 
-The open [v1.5.1 reader package](https://doi.org/10.5281/zenodo.24805044) includes the original v1.3 calculation. Its `python -B verify.py published` command runs a
+For readers with the v1.5.1 archive, `python -B verify.py published` includes the original
+v1.3 calculation. That part of the replay uses a
 standard-library-only Python verifier that loads a stored exact PSD certificate `Q` and checks,
 in exact arithmetic, that `ztilde(v)ᵀ Q ztilde(v) = G_hom(v)·|v|⁴` as a polynomial identity
 (full symbolic expansion, not sampling) and that `Q` is PSD on the complement of its exact

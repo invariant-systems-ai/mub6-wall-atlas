@@ -10,9 +10,10 @@ The numbers on the picture count states that tie. The lowest wall in the continu
 
 On the 15° spoke, six states win, then twelve tie, then the other six win as the pin moves outward. The crossings approach radius 0.6713 near 30°. On the 30° mirror, both groups tie all the way from just outside the center to just short of the tip.
 
-**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [Earlier family results and runnable reader package (v1.5.1)](https://doi.org/10.5281/zenodo.24805044)
+**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [v1.5.1 record (files restricted)](https://doi.org/10.5281/zenodo.24805044)
 
-Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zenodo.24640236) and the [v1.3 isolated-triple bound](https://doi.org/10.5281/zenodo.24637309).
+**Access update.** The v1.5.1 reader described as open in the paper now requires approved access.
+The [v1.4](https://doi.org/10.5281/zenodo.24640236) and [v1.3](https://doi.org/10.5281/zenodo.24637309) records are also public, with restricted files.
 
 The author’s [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) gives the mathematical argument for the full-family result. Its computational certificates are private, so readers cannot replay the full map from the public files. The preprint has not been peer reviewed.
 
@@ -37,21 +38,20 @@ classifies the twelve-message designs. They form 94 connected components. Once d
 related by measurement symmetries are identified, 11 components remain. Each has its own
 overlap pattern. Some contain infinitely many designs.
 
-Each preprint links to its verification ZIP on Zenodo. See Section 13 of the first paper
-and Section 16 of the companion for the checks. The PDFs are CC BY 4.0. The ZIPs have
-their own Reader Verification License on the two records.
+Both papers use computer-assisted proofs. Neither has been peer reviewed.
+Each Zenodo record offers a public verification ZIP under the Reader Verification License.
+The PDFs are CC BY 4.0. The ZIPs cover only the message results.
 
 ### Check the quaternionic pair
 
-Proposition 5.3 of [v1.4](https://doi.org/10.5281/zenodo.24640236) ruled out a third
-orthogonal unbiased vector for one specific pair. The new preprint rules out **every**
-such triple for these four bases. The command below checks only the original pair.
+[Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29) rules out a third
+orthogonal unbiased vector for one specific pair. [Two Is the Limit](https://doi.org/10.5281/zenodo.25658740)
+extends this to **every** such pair for the same four bases.
 
-Download and extract the [v1.5.1 reader ZIP](https://zenodo.org/records/24805044/files/One_equator_three_axes_v1.5_self_contained_reader.zip?download=1). From its root directory, with Python 3.11 or later, NumPy installed and assertions enabled, run
-
-```sh
-python -B verify.py fixed-pair
-```
+To check the result for all pairs, follow Section 13 of *Two Is the Limit* and the README in
+[its verification ZIP](https://zenodo.org/records/25658740/files/Two-Is-the-Limit-Verification.zip?download=1).
+For the classification and angle checks, see Section 16 of the companion and
+[its verification ZIP](https://zenodo.org/records/25658723/files/Eleven-Patterns-Checks.zip?download=1).
 
 ---
 
@@ -97,14 +97,16 @@ exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an ex
 attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
 deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
 in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). Cite [v1.5.1](https://doi.org/10.5281/zenodo.24805044) for the earlier family results and [v1.4](https://doi.org/10.5281/zenodo.24640236) for the original fixed-pair proof.
-The historical [v1.3 record](https://doi.org/10.5281/zenodo.24637309) identifies the release containing the isolated-triple certificate. The original entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233),
-which v1.3 includes in `baseline/`. The original certificate's identity is
+in [`ledger/nodes.json`](ledger/nodes.json). In [v1.6](https://doi.org/10.5281/zenodo.24829337), see Theorems 3.1–3.2
+for the family bounds and center, and Theorem 4.1 and Corollary 4.2 for the isolated triple.
+
+The original ledger entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233) (files restricted).
+The original certificate's identity is
 `sha256:c6badfeb...9f0b7`, which is the hash of the **decompressed** certificate. The June manifest
 `SHA256SUMS` pins the compressed file `evidence/global-wall-certificate-Q-exact.json.gz` at
 `116f8e63...`, and `gunzip -c global-wall-certificate-Q-exact.json.gz | sha256sum` reproduces
-`c6badfeb...` (so the pin is recomputable by anyone, not asserted). To verify the theorem itself,
-run the complex replay in step 3 below. If you work in Lean, start at
+`c6badfeb...` for readers who have the file. The [replay instructions below](#start-in-five-minutes)
+require a copy of the restricted reader for step 3. If you work in Lean, start at
 [`LEAN-LANDING.md`](LEAN-LANDING.md): the combinatorial spine is kernel-checked in `lean/`
 (`lake build Mub6Lemmas`, no mathlib), with scoped first formalization bricks. The `qiskit_game/`
 puzzle lab is a separate on-ramp for newcomers; you can ignore it entirely.
@@ -125,10 +127,8 @@ The goal is not for one person to own the problem. **The goal is to make the wal
 
 ## Start in five minutes
 
-This repository is the **atlas plus the puzzle lab**: the wall map, the ledger, the coordination
-docs, and a runnable game. The **exact proof** (the verifier, the PSD certificate, the 33
-research modules) lives in the **verification bundle** on Zenodo, not here, by design. Here is
-exactly what you can check, and where.
+You can check the ledger and explore the wall numerically from this repository.
+The exact upper-bound certificate for the isolated triple is in a separate, restricted archive.
 
 **1. See the map (this repo, no dependencies):**
 
@@ -144,20 +144,19 @@ python3 qiskit_game/src/mub6_game/feasibility.py   # self-test: the witness sits
 python3 qiskit_game/play.py                         # climb toward the wall and stall just below it
 ```
 
-**3. Verify the original complex bound and the fixed quaternionic pair.** Extract the [open reader ZIP](https://zenodo.org/records/24805044/files/One_equator_three_axes_v1.5_self_contained_reader.zip?download=1) and run the following commands from its root directory with Python 3.11 or later, NumPy installed and assertions enabled.
+**3. Earlier exact checks (restricted archive).** If you already have the
+[v1.5.1 reader](https://doi.org/10.5281/zenodo.24805044), run these commands from the extracted
+directory with Python 3.11 or later, NumPy installed and assertions enabled.
 
 ```sh
 python -B verify.py published
 python -B verify.py fixed-pair
 ```
 
-The first command checks the earlier published results, including the isolated complex triple. The second checks the pair and the obstruction to extending that particular pair. These commands cover claims from the earlier papers.
-
-> **The split is deliberate.** Steps 1 and 2 are checkable from this archive, in float (Mode B):
-> you can confirm the witness sits at the wall and watch a search stall just below it. Step 3,
-> the exact proof, requires the bundle (Mode A). Numerical agreement is not a certificate; the
-> bundle is where the theorem is decided. If any step fails on your platform, **that is a useful
-> result**: open an issue (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+The first command includes the isolated complex bound. The second checks the original
+quaternionic pair and excludes a third vector for that pair alone. Neither checks the
+full v1.6 map. Without the archive, you can still read the proofs in [v1.6](https://doi.org/10.5281/zenodo.24829337)
+and run steps 1 and 2. The numerical test illustrates the bound but cannot certify it.
 
 ## What's here
 
@@ -184,9 +183,8 @@ The first command checks the earlier published results, including the isolated c
 | `.github/ISSUE_TEMPLATE/` | Issue templates for contributing a brick or proposing a new wall. |
 | [`qiskit_game/`](qiskit_game/) | The puzzle lab: a Qiskit-powered teaching game that lets people *feel* the wall (search), then routes them to the proof (verify). |
 
-The artifact bundle it wraps (verifier, 33 research modules, Lean project, evidence JSONs) is
-the published companion to the paper; see its `README.md` for the full module inventory and
-the independent-verification section.
+The original bundle inventories the verifier, research modules, Lean project and evidence
+files in its README. Access to that bundle is restricted.
 
 ## Provenance: the ledger carries its own receipts
 
@@ -205,8 +203,8 @@ An earlier workflow also emitted signed commit receipts with an external tool wh
 To be clear about what that label means, because it is easy to misread: `proof_sketch` is AIIR's
 coarse research-evidence enum value, and in this atlas it means *author-supplied exact
 certificate, not yet independently rerun*. It does **not** mean the proof path is informal or the
-theorem is downgraded. The certificate is exact and the bundle verifies it deterministically
-(`make verify-global`); the label records only that the atlas has not yet received an *external*
+theorem is downgraded. The restricted June bundle checks the exact certificate deterministically
+(`make verify-global`). The label records that the Atlas has not yet received an *external*
 reproduction. Because that one enum value is ambiguous to mathematicians, each receipt also
 carries a finer label in `extensions.atlas_status`: `self_verified_exact`, `kernel_checked` (the
 Lean board layer), `computational_evidence`, `hypothesis` (open), or `independently_reproduced`.
@@ -221,7 +219,7 @@ one monolith. Here it is pointed entirely at MUB(6); the method is the only thin
 
 ## License
 
-Code is licensed under the **Apache License 2.0** ([`LICENSE-CODE`](LICENSE-CODE)); documents
+Code in this repository is licensed under the **Apache License 2.0** ([`LICENSE-CODE`](LICENSE-CODE)); documents
 under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). See [`LICENSE`](LICENSE) for the
 summary and [`DCO.md`](DCO.md) for how contributions are signed. Evidence JSONs are program
 output and carry no separate license. You keep authorship of your bricks. To cite the atlas,
