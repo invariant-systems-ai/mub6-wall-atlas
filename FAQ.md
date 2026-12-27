@@ -1,7 +1,8 @@
 # Skeptical FAQ
 
-Written for the reader whose first instinct is "this can't be right" or "what is this person
-actually claiming?" Those are the right instincts. Here are the honest answers.
+The Atlas asks how close three measurements can come to giving uniform outcomes.
+The two message papers ask what a receiver can still distinguish when four fixed
+measurements give exactly uniform outcomes.
 
 ### Did you solve MUB(6)?
 
@@ -12,35 +13,42 @@ Our question is about one pure state and three measurements. How close to unifor
 
 ### Then what is the actual claim?
 
-The Atlas ledger starts with the June theorem: after the canonical product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`,
-the maximum of the fourth-vector feasibility functional `f` over the unit sphere is
-`W = (88 + 3√6)/100`, attained, with a matching exact global upper bound. Everything else in
-the June bundle (T1, d=10/12/24, boards) is labeled companion material. [Corollary 4.2 of v1.6](https://doi.org/10.5281/zenodo.24829337) gives the sharp two-copy agreement bound.
+For the isolated product triple `{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`, the lowest match rate is
+`(24 − √6)/120`, about 17.96%. Measure two independent copies of the same pure state
+in the same uniformly chosen setting. Even at the minimum they agree more often than
+two fair dice (1/6). [Theorem 4.1 and Corollary 4.2 of v1.6](https://doi.org/10.5281/zenodo.24829337)
+give the sharp bound and its equivalent ledger score `max f = (88 + 3√6)/100`.
 
 ### Could a different quaternionic pair admit a third unbiased vector?
 
-No. The canonical triple extends to four bases over the quaternions. No three mutually
-orthogonal vectors give uniform outcomes in all four. [Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29)
-excludes a third vector for one particular pair. [Two Is the Limit](https://hexagonmath.org/2612.09291v1)
-reports a computer-assisted proof that **every** orthogonal pair of pure states with uniform
-outcomes is maximal. This result is specific to that quartet.
+For the [four bases in Proposition 8.1 of v1.6](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=28), the answer is **no**.
+[Proposition 8.3, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29)
+answers this for one pair. Theorem 1 of *Two Is the Limit* covers all pairs for
+those bases. No three mutually orthogonal pure states give uniform outcomes in all four.
 
 ### Why do the papers give limits of two, four and twelve?
 
-The receiver must distinguish the messages perfectly from one copy. Each of the four
-prescribed measurements must give uniform outcomes for every message. In quaternionic
-dimension six, two pure messages fit. Allowing mixtures raises that limit to four.
-Twelve is the limit in a different model. Each outcome of the corresponding measurement
-in complex dimension twelve represents a two-dimensional complex subspace.
+Each message must give all six answers with equal probability on each test.
+A receiver can use a different measurement to identify the message perfectly on one copy.
+
+- **Two** is the maximum for quaternionic pure states in dimension six.
+- **Four** is the maximum when mixtures are allowed. Theorem 3 achieves it with two pure and two mixed states.
+- **Twelve** is the maximum for pure states in the complex twelve-dimensional model of Theorem 4. Each test still has six outcomes, each represented by a rank-two projector.
 
 ### Does eleven mean there are only eleven codes?
 
-No. [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1)
-finds 88 isolated codes, four circles and two six-dimensional tori. That makes 94 connected
-components. Two designs share a pattern exactly when a unitary symmetry of the tests followed
-by a continuous change of the design takes one to the other while preserving both requirements.
-There are eleven such patterns. Within a flexible family, the paper's angle test decides
-whether a symmetry alone suffices.
+No. Theorem 1 of *Eleven overlap patterns for twelve messages* counts codes after
+ignoring message order and overall phases. It finds **88 isolated codes, four circles
+and two six-dimensional tori**. These are 94 connected components.
+
+The messages themselves are orthogonal. So what overlaps? Give the receiver the
+partner of each message under the symmetry `J` and record how often the reader gives
+each answer. Those probabilities form a 12 × 12 table. Relabeling the messages moves
+the rows and columns together. Figure 1 shows the eleven patterns side by side.
+
+By Theorem 2, two codes have the same pattern exactly when a symmetry of the four
+tests followed by a continuous change through valid codes takes one to the other.
+Within a flexible family, Theorems 5 and 6 decide whether a symmetry alone suffices.
 
 ### Did 128 cells finish the whole map?
 
@@ -48,30 +56,30 @@ The 128 cells cover the orange strip on the figure. Within it the same six movin
 
 ### Didn't McNulty and Weigert already prove no vector extends this triple?
 
-Yes, and that is the honest framing, not a gotcha. McNulty and Weigert proved analytically, years
-ago, that no mutually unbiased vector extends a triple of mutually unbiased *product* bases, i.e.
-that `f` never reaches `1` here. The **existence/impossibility** content for this triple is theirs,
-and we do not reopen it. What is new in this brick is the **exact extremal value**
-`W = (88 + 3√6)/100` and a **machine-checkable two-sided certificate** for it: we compute and
-certify the constant the obstruction stops at. If your reaction is "they closed this and you
-computed the number," that is correct, and the exact value plus a runnable certificate is
-precisely the contribution. See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
+Yes. [McNulty and Weigert, Theorem 1](https://arxiv.org/abs/1203.6887) proved that no state vector
+gives uniform outcomes in all three bases of a mutually unbiased product triple in
+complex dimension six. For the isolated triple, this implies `f < 1`. The Atlas asks
+how close `f` can get to 1. The answer is the attained maximum `(88 + 3√6)/100`.
+See [Acknowledgments](ACKNOWLEDGMENTS.md) for the earlier work.
 
 ### Which checks can I run without requesting access?
 
 The [ledger and numerical example](README.md#start-in-five-minutes) run from this repository.
-The [v1.5.1 Zenodo record](https://doi.org/10.5281/zenodo.24805044) is public, but its files are now restricted,
-even though v1.6 describes the reader as open. The full-map certificates are private.
+The two message preprints use computer-assisted proofs and provide public checks.
+Neither has been peer reviewed.
 
-Both message papers are computer-assisted preprints. Neither has been peer reviewed.
-Read the papers on Hexagon and get the verification ZIPs from Zenodo.
-
-| Preprint | Verification package |
+| Read on Hexagon | Verification files on Zenodo |
 | --- | --- |
-| [Two Is the Limit](https://hexagonmath.org/2612.09291v1) | [Message limits](https://doi.org/10.5281/zenodo.25658740) |
-| [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1) | [Classification and angles](https://doi.org/10.5281/zenodo.25658723) |
+| [Two Is the Limit](https://hexagonmath.org/2612.09291v1), Section 13 | [Catalogue and message limits](https://doi.org/10.5281/zenodo.25658740) |
+| [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1), Section 16 | [Classification and angles](https://doi.org/10.5281/zenodo.25658723) |
 
-These packages cover the message results. They do not include the earlier Atlas reader.
+The companion checks run on their own, but completeness depends on the catalogue
+in the first paper. For a full replay, extract the archives separately and follow
+both guides. Keep the first ZIP intact for the companion’s optional cross-check.
+
+The earlier [v1.5.1 record](https://doi.org/10.5281/zenodo.24805044) is public.
+Its reader files are restricted, even though v1.6 describes them as open.
+The full-map certificates are private.
 
 ### Why should I believe the upper bound rather than just the attainment?
 

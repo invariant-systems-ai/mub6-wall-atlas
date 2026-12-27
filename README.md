@@ -1,6 +1,6 @@
 # The MUB(6) Wall Atlas
 
-Two fair dice match about 1,667 times in 10,000 rolls. How close can two copies of the same quantum state come? Pick a spot on the map to choose three measurements. Each trial picks one of the three at random and uses it on both copies. The **wall** at that spot is the lowest average match rate any pure state can reach.
+Two fair dice match about 1,667 times in 10,000 rolls. How close can two independent copies of the same pure quantum state come? Pick a spot on the map to choose three measurements. On each trial, choose one measurement uniformly at random and use it on both copies. The **wall** at that spot is the lowest average match rate any pure state can reach.
 
 **[Meet the states that reach the wall](CORRIDOR.md)**
 
@@ -10,75 +10,73 @@ The numbers on the picture count states that tie. The lowest wall in the continu
 
 On the 15° spoke, six states win, then twelve tie, then the other six win as the pin moves outward. The crossings approach radius 0.6713 near 30°. On the 30° mirror, both groups tie all the way from just outside the center to just short of the tip.
 
-**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [v1.5.1 record (files restricted)](https://doi.org/10.5281/zenodo.24805044)
-
-**Access update.** The v1.5.1 reader described as open in the paper now requires approved access.
-The [v1.4](https://doi.org/10.5281/zenodo.24640236) and [v1.3](https://doi.org/10.5281/zenodo.24637309) records are also public, with restricted files.
-
-The author’s [v1.6 preprint](https://doi.org/10.5281/zenodo.24829337) gives the mathematical argument for the full-family result. Its computational certificates are private, so readers cannot replay the full map from the public files. The preprint has not been peer reviewed.
+[**One equator, three axes** (v1.6)](https://doi.org/10.5281/zenodo.24829337) gives the argument for the full map.
+The preprint has not been peer reviewed. Its computational certificates for the full map are private.
+The [v1.5.1 reader](https://doi.org/10.5281/zenodo.24805044) described as open in v1.6 is now restricted,
+as are the files for [v1.4](https://doi.org/10.5281/zenodo.24640236) and [v1.3](https://doi.org/10.5281/zenodo.24637309).
 
 ## How many messages can four measurements hide?
 
-Over the quaternions, the canonical triple below extends to four mutually unbiased bases.
-Suppose each of these measurements gives all six answers with equal probability
-for every message. How many messages can a receiver tell apart perfectly using a different
-measurement on a single copy?
+Imagine four buttons. Press any one and all six answers are equally likely, whichever
+message was sent. How many messages can a receiver still tell apart perfectly with
+a different measurement on one copy?
 
-[**Two Is the Limit**](https://hexagonmath.org/2612.09291v1) gives the following maxima
-for this particular choice of tests.
+The answer depends on which states the sender can use. The first two rows use the
+[four fixed bases in Proposition 8.1 of v1.6](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=28).
+The last row uses their complex representation. Each of the six outcomes now corresponds
+to a two-dimensional subspace.
 
-| State space and measurements | Maximum number of messages |
-| --- | ---: |
-| Quaternionic dimension six, four fixed bases, pure states | 2 |
-| Same four bases, mixtures allowed | 4 |
-| Complex dimension twelve, corresponding rank-two measurements, pure states | 12 |
+| States the sender can use | Maximum messages | *Two Is the Limit* |
+| --- | ---: | --- |
+| Quaternionic dimension six, pure states | **2** | Theorem 1 |
+| Same four bases, mixtures allowed | **4** | Theorem 3 |
+| Complex dimension twelve, pure states | **12** | Theorem 4 |
 
-[**Eleven overlap patterns for twelve messages**](https://hexagonmath.org/2612.09292v1)
-classifies the twelve-message designs. They form 94 connected components. Once designs
-related by measurement symmetries are identified, 11 components remain. Each has its own
-overlap pattern. Some contain infinitely many designs.
+The companion classifies the twelve-message codes. Once message order and overall
+phases are ignored, the codes form 94 connected components. Symmetries of the tests
+group them into **11 classes**, one per weighted overlap pattern. Some patterns
+contain infinitely many codes.
 
-Both papers use computer-assisted proofs. Neither has been peer reviewed.
-The PDFs are CC BY 4.0. Zenodo hosts the verification packages for the
-[message limits](https://doi.org/10.5281/zenodo.25658740) and the
-[overlap patterns and angles](https://doi.org/10.5281/zenodo.25658723)
-under the Reader Verification License. The ZIPs cover only the message results.
+| Read on Hexagon | Check on Zenodo |
+| --- | --- |
+| [Two Is the Limit](https://hexagonmath.org/2612.09291v1) | [Message limits](https://doi.org/10.5281/zenodo.25658740) · [Download ZIP](https://zenodo.org/records/25658740/files/Two-Is-the-Limit-Verification.zip?download=1) |
+| [Eleven overlap patterns for twelve messages](https://hexagonmath.org/2612.09292v1) | [Classification and angles](https://doi.org/10.5281/zenodo.25658723) · [Download ZIP](https://zenodo.org/records/25658723/files/Eleven-Patterns-Checks.zip?download=1) |
+
+Both preprints use computer-assisted proofs. Neither has been peer reviewed.
+The PDFs are CC BY 4.0. The ZIPs use the Reader Verification License.
 
 ### Check the quaternionic pair
 
-[Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29) rules out a third
-orthogonal unbiased vector for one specific pair. [Two Is the Limit](https://hexagonmath.org/2612.09291v1)
-extends this to **every** such pair for the same four bases.
+[Proposition 8.3 of v1.6, p. 29](https://zenodo.org/records/24829337/files/One_equator_three_axes_v1.6.pdf#page=29)
+rules out adding a third orthogonal unbiased state to one particular pair.
+Theorem 1 of *Two Is the Limit* proves this for **every** such pair in the same quartet.
 
-To check the result for all pairs, follow Section 13 of *Two Is the Limit* and the README in
-[its verification ZIP](https://zenodo.org/records/25658740/files/Two-Is-the-Limit-Verification.zip?download=1).
-For the classification and angle checks, see Section 16 of the companion and
-[its verification ZIP](https://zenodo.org/records/25658723/files/Eleven-Patterns-Checks.zip?download=1).
+For the full check, start with Section 13 of *Two Is the Limit*. The companion relies
+on that paper’s catalogue. Section 16 of the companion explains how to compare the
+two ZIPs. Neither ZIP checks the earlier wall map.
 
 ---
 
 ## Where the Atlas began
 
-The first brick is already on the table. After the canonical product triple
-`{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`, the maximum fourth-vector feasibility value is exactly
+The original question concerned the isolated product triple
+`{Z₂⊗Z₃, X₂⊗Q₀, Y₂⊗Q₁}`. For this triple, two independent copies of the same pure
+state measured in the same uniformly chosen setting agree with probability at least
+**(24 − √6)/120 ≈ 17.96%**. A state attains that bound.
+
+The ledger records the same result as a maximum of the fourth-vector feasibility score
+`f`. [Theorem 4.1 and Corollary 4.2 of v1.6](https://doi.org/10.5281/zenodo.24829337) connect the two scales.
 
 > **max f = W = (88 + 3√6) / 100**
 
-proved on both sides: attainment by an explicit algebraic witness, and the matching global
-upper bound by an exact PSD/Veronese certificate (degree-4 Sym^4) with deterministic closure
-over a group of 432 symmetries of the triple. The paper gives the same bound as a
-minimum mean agreement probability of `(24 − √6)/120 ≈ 0.17959` when two independent copies
-of the same pure state are measured in the same uniformly chosen setting.
-
 Two 2026 preprints report proofs that the maximum number of mutually unbiased bases in
-complex dimension six is three. The paper proves how close one pure state can come to
-uniform outcomes for the specific triple above. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
+complex dimension six is three. [OpenAI preprint](https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026) · [Cárdenes Wuttig and Tindall classification](https://arxiv.org/abs/2611.06917).
 
-The MUB(6) problem, Zauner's bound, the product-MUB
-constructions, and the entanglement obstruction this work leans on are decades of prior work
-(Wootters and Fields; Zauner; Bengtsson et al.; **McNulty and Weigert**; Jaming et al.; and
-others). The contribution here is the *exactness and checkability of particular walls*, not their
-existence or the machinery that frames them. See [`ACKNOWLEDGMENTS.md`](ACKNOWLEDGMENTS.md).
+[McNulty and Weigert, Theorem 1](https://arxiv.org/abs/1203.6887) showed that no pure state
+gives uniform outcomes in all three bases of a mutually unbiased product triple in complex dimension six.
+The Atlas asks how close a state can get. See [Acknowledgments](ACKNOWLEDGMENTS.md)
+for work by Wootters and Fields, Zauner, Bengtsson and colleagues, Jaming and colleagues,
+and others.
 
 ## First time here
 
@@ -94,13 +92,11 @@ clear written critiques.
 
 ## For researchers (verification path)
 
-If you are here to evaluate the mathematics rather than to play: the result is the two-sided
-exact theorem `max f = W = (88 + 3*sqrt(6))/100` for the canonical triple (an explicit
-attainment witness plus a matching exact PSD/Veronese certificate, degree-4 Sym^4, with
-deterministic closure over a group of 432 symmetries of the triple). The honest non-claims live
-in [`FAQ.md`](FAQ.md). The load-bearing claim and its evidence level are node `W.canonical-triple`
-in [`ledger/nodes.json`](ledger/nodes.json). In [v1.6](https://doi.org/10.5281/zenodo.24829337), see Theorems 3.1–3.2
-for the family bounds and center, and Theorem 4.1 and Corollary 4.2 for the isolated triple.
+In [v1.6](https://doi.org/10.5281/zenodo.24829337), Theorems 3.1 and 3.2 cover the family bounds
+and center. For the isolated triple, the proof combines an explicit state with an exact
+positive semidefinite certificate on `Sym⁴`, using 432 symmetries of the triple.
+See the [FAQ](FAQ.md) for the scope of the checks and `W.canonical-triple` in
+[`ledger/nodes.json`](ledger/nodes.json) for the evidence behind that bound.
 
 The original ledger entries pin the [June v1.1 bundle](https://doi.org/10.5281/zenodo.20682233) (files restricted).
 The original certificate's identity is
