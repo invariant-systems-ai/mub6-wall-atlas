@@ -33,6 +33,6 @@ The strip lies entirely before the crossing on each of its spokes.
 
 Noah Erlwein reports a private Lean 4 verification covering all 128 cells and 127 joins. The theorem uses `propext`, `Classical.choice` and `Quot.sound`. It is outside the Atlas’s scored two-axiom category. The proof files are private, so this result cannot yet be independently replayed from the public repository.
 
-The [v1.5.1 reader package](https://doi.org/10.5281/zenodo.24805044) contains the earlier results at the center and the two extremes of the continuous family.
+[Theorems 3.1 and 3.2 of v1.6](https://doi.org/10.5281/zenodo.24829337) give the two extremes of the continuous family and its center value. The [v1.5.1 record](https://doi.org/10.5281/zenodo.24805044) is public, but its reader files are restricted. Those earlier checks do not cover the strip or the full map.
 
 Text and figure by Noah Erlwein, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

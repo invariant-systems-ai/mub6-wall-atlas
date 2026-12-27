@@ -2,9 +2,9 @@
 
 **[Where the winning states change across the family](CORRIDOR.md)**
 
-**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [Earlier family results and runnable reader package (v1.5.1)](https://doi.org/10.5281/zenodo.24805044)
+**[Read the v1.6 preprint](https://doi.org/10.5281/zenodo.24829337)** · [v1.5.1 record (files restricted)](https://doi.org/10.5281/zenodo.24805044)
 
-Historical records for the [v1.4 fixed-pair result](https://doi.org/10.5281/zenodo.24640236) and the [v1.3 isolated-triple bound](https://doi.org/10.5281/zenodo.24637309).
+The [v1.4](https://doi.org/10.5281/zenodo.24640236) and [v1.3](https://doi.org/10.5281/zenodo.24637309) records are also public, with restricted files.
 
 The atlas is a community project for mapping small, checkable obstruction results around the
 mutually unbiased bases problem in dimension six. The first mapped wall is deliberately narrow:
@@ -12,16 +12,16 @@ after one canonical product triple, the fourth-vector feasibility maximum is exa
 
 > **max f = W = (88 + 3√6) / 100**.
 
-That does **not** solve MUB(6). It gives one exact, reproducible brick: an explicit attainment
-witness plus a matching exact certificate for the upper bound. The invitation is to inspect it,
-rerun it, formalize pieces of it, port a checker, visualize it, or find a flaw.
+The paper gives a state that attains this value and an exact certificate for the upper bound.
+You can test the state numerically here. Replaying the exact certificate requires a copy of
+the restricted reader.
 
 ## Pick your door
 
 | door | start here | what you can do |
 |---|---|---|
 | **Evaluate the theorem** | [`README.md`](README.md), [`FAQ.md`](FAQ.md) | Check the precise claim, non-claims, DOI pins, and verifier path. |
-| **Run the atlas locally** | [`README.md#start-in-five-minutes`](README.md#start-in-five-minutes) | Validate the ledger, run the numerical wall room, then fetch the exact bundle. |
+| **Run the atlas locally** | [`README.md#start-in-five-minutes`](README.md#start-in-five-minutes) | Validate the ledger and run the numerical example without the restricted files. |
 | **Contribute a brick** | [`SEED_ISSUES.md`](SEED_ISSUES.md), [`CONTRIBUTING.md`](CONTRIBUTING.md) | Pick a small reproduction, audit, formalization, visualization, or survey task. |
 | **Use Lean** | [`LEAN-LANDING.md`](LEAN-LANDING.md), [`lean/`](lean/) | Build the kernel-checked combinatorial layer and choose a scoped formalization target. |
 | **Use Wolfram** | [`WOLFRAM-LANDING.md`](WOLFRAM-LANDING.md), [`wolfram/`](wolfram/) | Reproduce and visualize the wall in exact-symbolic Wolfram Language. |
@@ -41,7 +41,9 @@ python3 qiskit_game/src/mub6_game/feasibility.py
 python3 qiskit_game/play.py
 ```
 
-For the isolated complex triple and the fixed quaternionic pair, follow the [reader package commands](README.md#start-in-five-minutes).
+For the earlier exact checks, [step 3](README.md#start-in-five-minutes) assumes you already have
+the v1.5.1 reader. The [two preprints on distinguishable messages](README.md#how-many-messages-can-four-measurements-hide)
+have their own publicly downloadable checks.
 
 ## AI is allowed; evidence still has to land
 
